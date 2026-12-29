@@ -362,42 +362,61 @@ a {
 
 .hero {
   position: relative;
-  min-height: calc(100svh - 80px);
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  justify-content: flex-start;
   align-items: center;
   text-align: center;
-  padding: 40px 20px 26px;
-  background: linear-gradient(180deg, var(--page-bg) 0%, #f4f7ef 52%, var(--track) 100%);
+  padding: 40px 0 0;
+  background: linear-gradient(180deg, var(--page-bg) 0%, #f4f7ef 100%);
   overflow: hidden;
-}
-
-.hero-backdrop {
-  position: absolute;
-  inset: auto 0 0 0;
-  height: 52%;
-  min-height: 290px;
-  max-height: 490px;
-  background-image:
-    linear-gradient(180deg, #f4f7ef 0%, rgba(244, 247, 239, 0.35) 28%, rgba(244, 247, 239, 0) 56%),
-    url('../assets/scenes/park-meadow.jpg');
-  background-size: cover;
-  background-position: center bottom;
-  background-repeat: no-repeat;
-  pointer-events: none;
-  z-index: 0;
-  opacity: 0.9;
 }
 
 .hero-content {
   position: relative;
-  z-index: 2;
+  z-index: 3;
   max-width: 720px;
   margin-inline: auto;
+  padding-inline: 20px;
   display: flex;
   flex-direction: column;
   align-items: center;
+}
+
+/* Locked aspect-ratio meadow scene so characters NEVER drift off the ground line */
+.hero-scene-wrap {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  margin-top: -12px;
+}
+
+.hero-scene {
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+  width: max(100%, 760px);
+  aspect-ratio: 1800 / 680;
+}
+
+.hero-meadow-img {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: auto;
+  pointer-events: none;
+  user-select: none;
+  z-index: 0;
+}
+
+.hero-meadow-fade {
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 36%;
+  background: linear-gradient(180deg, #f4f7ef 0%, rgba(244, 247, 239, 0.72) 38%, rgba(244, 247, 239, 0) 100%);
+  pointer-events: none;
+  z-index: 1;
 }
 
 .hero-title {
@@ -461,17 +480,18 @@ a {
   flex-shrink: 0;
 }
 
-/* Hero Character Trio Stage */
+/* Hero Character Trio Stage — locked in % coordinates relative to .hero-scene */
 .hero-stage {
-  position: relative;
+  position: absolute;
+  left: 50%;
+  bottom: 31%;
+  transform: translateX(-50%);
   z-index: 2;
-  width: min(840px, 100%);
-  margin: 34px auto 10px;
+  width: 56%;
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   align-items: end;
-  gap: clamp(8px, 2.5vw, 32px);
-  padding-inline: 8px;
+  gap: 5%;
 }
 
 .crew-member {
@@ -482,24 +502,24 @@ a {
 }
 
 .crew-member--leader {
-  transform: translateY(-10px);
+  transform: translateY(-4%);
 }
 
 .score-bubble {
   position: relative;
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 4px;
   background: var(--page-bg);
-  border: 3px solid var(--ink);
-  border-radius: 14px;
-  padding: 6px 14px;
+  border: 2.5px solid var(--ink);
+  border-radius: 12px;
+  padding: 5px 12px;
   font-family: var(--font-display);
   font-weight: 900;
-  font-size: clamp(1.02rem, 2vw, 1.24rem);
+  font-size: clamp(0.88rem, 1.4vw, 1.2rem);
   color: var(--ink);
-  box-shadow: 0 4px 0 var(--ink);
-  margin-bottom: 12px;
+  box-shadow: 0 3px 0 var(--ink);
+  margin-bottom: 10px;
   white-space: nowrap;
 }
 
@@ -507,24 +527,24 @@ a {
   content: '';
   position: absolute;
   left: 50%;
-  bottom: -9px;
-  width: 14px;
-  height: 14px;
+  bottom: -8px;
+  width: 12px;
+  height: 12px;
   background: var(--page-bg);
-  border-right: 3px solid var(--ink);
-  border-bottom: 3px solid var(--ink);
+  border-right: 2.5px solid var(--ink);
+  border-bottom: 2.5px solid var(--ink);
   transform: translateX(-50%) rotate(45deg);
 }
 
 .rank-chip {
   position: absolute;
-  top: -13px;
-  right: -13px;
-  padding: 2px 8px;
+  top: -12px;
+  right: -12px;
+  padding: 1px 7px;
   border-radius: 999px;
-  border: 2.5px solid var(--ink);
+  border: 2px solid var(--ink);
   font-family: var(--font-display);
-  font-size: 0.78rem;
+  font-size: clamp(0.66rem, 0.9vw, 0.78rem);
   font-weight: 900;
   line-height: 1.25;
   color: var(--ink);
@@ -546,22 +566,23 @@ a {
 
 .crew-sprite-wrap {
   position: relative;
+  width: 100%;
   display: flex;
   flex-direction: column;
   align-items: center;
 }
 
 .crew-sprite {
-  width: clamp(106px, 19vw, 188px);
+  width: 92%;
   height: auto;
   position: relative;
   z-index: 2;
-  filter: drop-shadow(0 6px 0 rgba(52, 51, 58, 0.14));
+  filter: drop-shadow(0 5px 0 rgba(52, 51, 58, 0.14));
   animation: crew-bob 2.8s ease-in-out infinite;
 }
 
 .crew-member:nth-child(2) .crew-sprite {
-  width: clamp(120px, 22vw, 212px);
+  width: 104%;
   animation-delay: -0.9s;
 }
 
@@ -570,11 +591,11 @@ a {
 }
 
 .crew-shadow {
-  width: 68%;
-  height: 16px;
+  width: 66%;
+  height: 14px;
   border-radius: 50%;
   background: rgba(52, 51, 58, 0.22);
-  margin-top: -10px;
+  margin-top: -8px;
   z-index: 1;
 }
 
@@ -584,20 +605,22 @@ a {
     transform: translateY(0px) rotate(0deg);
   }
   50% {
-    transform: translateY(-9px) rotate(-1.2deg);
+    transform: translateY(-7px) rotate(-1deg);
   }
 }
 
-/* Growing & Pulsing Down Arrow (from KeepUp back button icon) */
+/* Growing & Pulsing Down Arrow locked near bottom center of meadow */
 .scroll-arrow {
-  position: relative;
-  z-index: 2;
+  position: absolute;
+  left: 50%;
+  bottom: 5%;
+  transform: translateX(-50%);
+  z-index: 3;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 58px;
-  height: 58px;
-  margin-top: 10px;
+  width: 56px;
+  height: 56px;
   text-decoration: none;
   border-radius: 50%;
   transition: filter 0.16s ease;
@@ -686,14 +709,17 @@ a {
   margin: 0;
 }
 
-/* Challenge Category Grid */
+/* Challenge Category Grid — balanced centered wrap */
 .habit-grid {
-  display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 18px;
 }
 
 .habit-card {
+  flex: 1 1 196px;
+  max-width: 240px;
   background: var(--page-bg);
   border: var(--stroke);
   border-color: var(--border-strong);
@@ -1404,8 +1430,9 @@ a {
    ========================================================================== */
 
 @media (max-width: 1024px) {
-  .habit-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+  .habit-card {
+    flex: 1 1 calc(33.333% - 14px);
+    max-width: 290px;
   }
   .footer-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1421,7 +1448,6 @@ a {
     display: inline-flex;
   }
   .feature-split,
-  .closet-showcase,
   .privacy-banner {
     grid-template-columns: 1fr;
   }
@@ -1440,12 +1466,19 @@ a {
   .brand-logo {
     height: 38px;
   }
+  .hero-scene-wrap {
+    margin-top: 8px;
+  }
   .habit-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 12px;
   }
+  .habit-card {
+    flex: 1 1 calc(50% - 8px);
+    max-width: none;
+  }
   .habit-card:last-child {
-    grid-column: span 2;
+    flex: 1 1 100%;
+    max-width: 320px;
   }
   .store-dock {
     width: 100%;
@@ -1454,10 +1487,6 @@ a {
   }
   .store-btn {
     width: 100%;
-  }
-  .score-bubble {
-    padding: 4px 10px;
-    font-size: 0.9rem;
   }
   .footer-grid {
     grid-template-columns: 1fr;

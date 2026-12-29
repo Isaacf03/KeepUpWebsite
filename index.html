@@ -74,8 +74,6 @@
 
     <main>
       <section class="hero" aria-labelledby="hero-heading">
-        <div class="hero-backdrop" aria-hidden="true"></div>
-
         <div class="hero-content">
           <h1 id="hero-heading" class="comic-title hero-title">
             Keep Up<br />with Friends
@@ -103,44 +101,51 @@
           </div>
         </div>
 
-        <div class="hero-stage" aria-label="KeepUp characters Cloud, Star, and Leaf competing on a daily step challenge">
-          <div class="crew-member">
-            <div class="score-bubble">
-              <span>6,490</span>
-              <span class="rank-chip rank-chip--3rd">3rd</span>
-            </div>
-            <div class="crew-sprite-wrap">
-              <img class="crew-sprite" src="./assets/characters/cloud.png" alt="Cloud character" />
-              <span class="crew-shadow" aria-hidden="true"></span>
-            </div>
-          </div>
+        <div class="hero-scene-wrap">
+          <div class="hero-scene">
+            <img class="hero-meadow-img" src="./assets/scenes/park-meadow.jpg" alt="" aria-hidden="true" />
+            <div class="hero-meadow-fade" aria-hidden="true"></div>
 
-          <div class="crew-member crew-member--leader">
-            <div class="score-bubble">
-              <span>9,840</span>
-              <span class="rank-chip rank-chip--1st">1st</span>
-            </div>
-            <div class="crew-sprite-wrap">
-              <img class="crew-sprite" src="./assets/characters/star.png" alt="Star character leading the challenge" />
-              <span class="crew-shadow" aria-hidden="true"></span>
-            </div>
-          </div>
+            <div class="hero-stage" aria-label="KeepUp characters Cloud, Star, and Leaf competing on a daily step challenge">
+              <div class="crew-member">
+                <div class="score-bubble">
+                  <span>6,490</span>
+                  <span class="rank-chip rank-chip--3rd">3rd</span>
+                </div>
+                <div class="crew-sprite-wrap">
+                  <img class="crew-sprite" src="./assets/characters/cloud.png" alt="Cloud character" />
+                  <span class="crew-shadow" aria-hidden="true"></span>
+                </div>
+              </div>
 
-          <div class="crew-member">
-            <div class="score-bubble">
-              <span>8,120</span>
-              <span class="rank-chip rank-chip--2nd">2nd</span>
+              <div class="crew-member crew-member--leader">
+                <div class="score-bubble">
+                  <span>9,840</span>
+                  <span class="rank-chip rank-chip--1st">1st</span>
+                </div>
+                <div class="crew-sprite-wrap">
+                  <img class="crew-sprite" src="./assets/characters/star.png" alt="Star character leading the challenge" />
+                  <span class="crew-shadow" aria-hidden="true"></span>
+                </div>
+              </div>
+
+              <div class="crew-member">
+                <div class="score-bubble">
+                  <span>8,120</span>
+                  <span class="rank-chip rank-chip--2nd">2nd</span>
+                </div>
+                <div class="crew-sprite-wrap">
+                  <img class="crew-sprite" src="./assets/characters/leaf.png" alt="Leaf character" />
+                  <span class="crew-shadow" aria-hidden="true"></span>
+                </div>
+              </div>
             </div>
-            <div class="crew-sprite-wrap">
-              <img class="crew-sprite" src="./assets/characters/leaf.png" alt="Leaf character" />
-              <span class="crew-shadow" aria-hidden="true"></span>
-            </div>
+
+            <a class="scroll-arrow" href="#habits" aria-label="Scroll to features">
+              <img src="./assets/icons/back.png" alt="" />
+            </a>
           </div>
         </div>
-
-        <a class="scroll-arrow" href="#habits" aria-label="Scroll to features">
-          <img src="./assets/icons/back.png" alt="" />
-        </a>
       </section>
 
       <section id="habits" class="section">
@@ -149,7 +154,7 @@
             <span class="eyebrow">Challenges</span>
             <h2 class="section-title">Five daily challenges</h2>
             <p class="section-lead">
-              Run one by yourself or pull friends into the same 7-day board. Here is what you can track.
+              Run one by yourself or invite friends to share the same goal.
             </p>
           </div>
 
@@ -159,7 +164,7 @@
                 <img src="./assets/icons/steps.png" alt="Steps icon" />
               </div>
               <h3>Steps</h3>
-              <p>Hit 10,000 steps today or race to 40,000 before Sunday. Coffee stops count.</p>
+              <p>Helps you move more during the day and turn casual walks into a steady routine.</p>
             </article>
 
             <article class="habit-card">
@@ -167,7 +172,7 @@
                 <img src="./assets/icons/water.png" alt="Water bottle icon" />
               </div>
               <h3>Water Intake</h3>
-              <p>56 cups over a week. Eight a day, logged with a tap when you finish a glass.</p>
+              <p>Helps you remember to drink enough water throughout the day.</p>
             </article>
 
             <article class="habit-card">
@@ -175,7 +180,7 @@
                 <img src="./assets/icons/screen-time.png" alt="Screen time icon" />
               </div>
               <h3>Screen Time</h3>
-              <p>Stay under 3 hours of phone scrolling a day. Lower beats higher, resets at midnight.</p>
+              <p>Helps you cut back on scrolling and keep more time for real life.</p>
             </article>
 
             <article class="habit-card">
@@ -183,7 +188,7 @@
                 <img src="./assets/icons/sleep.png" alt="Sleep icon" />
               </div>
               <h3>Sleep Time</h3>
-              <p>56 hours in 7 nights. A simple nudge to close the phone before 11 PM.</p>
+              <p>Helps you keep a steadier bedtime and wake up more rested.</p>
             </article>
 
             <article class="habit-card">
@@ -191,7 +196,7 @@
                 <img src="./assets/icons/reading.png" alt="Reading book icon" />
               </div>
               <h3>Reading</h3>
-              <p>Read 140 pages in a week. Twenty pages before bed adds up fast.</p>
+              <p>Helps you finish more books by making time to read a little each day.</p>
             </article>
           </div>
         </div>
@@ -239,51 +244,6 @@
                   alt="KeepUp characters Star, Cloud, and Leaf sprinting across a finish line"
                 />
               </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="section">
-        <div class="container">
-          <div class="closet-showcase" data-reveal>
-            <div class="phone-frame">
-              <img
-                src="./assets/scenes/closet-preview.jpg"
-                alt="KeepUp Closet screen showing customizable Star, Cloud, and Leaf outfits"
-              />
-            </div>
-
-            <div>
-              <span class="eyebrow">Closet &amp; Rewards</span>
-              <h2 class="section-title">Dress your character with coins you earn</h2>
-              <p class="section-lead">
-                No pay-to-win badges. Show up, finish challenges, and spend free Coins on new fits.
-              </p>
-
-              <ul class="feature-list">
-                <li>
-                  <img src="./assets/icons/coin.png" alt="" />
-                  <div>
-                    <strong>Coins From Real Goals</strong>
-                    <span>Every completed goal drops Coins and XP straight into your account.</span>
-                  </div>
-                </li>
-                <li>
-                  <img src="./assets/icons/shop.png" alt="" />
-                  <div>
-                    <strong>Outfits &amp; Backgrounds</strong>
-                    <span>Swap hoodies, bottoms, sneakers, and chat backgrounds inside the Shop.</span>
-                  </div>
-                </li>
-                <li>
-                  <img src="./assets/icons/xp.png" alt="" />
-                  <div>
-                    <strong>Save Multiple Looks</strong>
-                    <span>Switch between Star, Cloud, and Leaf and keep Outfit 1 and Outfit 2 ready to go.</span>
-                  </div>
-                </li>
-              </ul>
             </div>
           </div>
         </div>
