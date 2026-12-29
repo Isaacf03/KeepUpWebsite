@@ -18,6 +18,38 @@ function initSite() {
     }
   });
 
+  document.querySelectorAll('[data-deletion-email]').forEach((el) => {
+    const email = KEEPUP_CONFIG.deletionEmail;
+    if (el.tagName === 'A') {
+      const subject = encodeURIComponent('KeepUp Account Deletion Request');
+      const body = encodeURIComponent(
+        'Please permanently delete my KeepUp account.\n\nSign-in method (Google / Apple / Email): \nAccount email or @username: \n',
+      );
+      el.setAttribute('href', `mailto:${email}?subject=${subject}&body=${body}`);
+      if (el.hasAttribute('data-show-email')) {
+        el.textContent = email;
+      }
+    } else {
+      el.textContent = email;
+    }
+  });
+
+  document.querySelectorAll('[data-copy-deletion-email]').forEach((btn) => {
+    btn.addEventListener('click', async () => {
+      const email = KEEPUP_CONFIG.deletionEmail;
+      const original = btn.textContent;
+      try {
+        await navigator.clipboard.writeText(email);
+        btn.textContent = 'Copied!';
+      } catch {
+        btn.textContent = email;
+      }
+      window.setTimeout(() => {
+        btn.textContent = original;
+      }, 2000);
+    });
+  });
+
   document.querySelectorAll('[data-effective-date]').forEach((el) => {
     el.textContent = KEEPUP_CONFIG.legalEffectiveDate;
   });

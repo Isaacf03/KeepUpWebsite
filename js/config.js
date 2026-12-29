@@ -17,9 +17,10 @@ export const KEEPUP_CONFIG = {
   googlePlayStoreUrl: 'https://play.google.com/store/apps/details?id=com.ifg.keepup',
   googlePlayStoreLive: false, // Set to true once the real Google Play listing is published
 
-  // Contact & Support
+  // Contact & Support (placeholders until real inboxes are live)
   supportEmail: 'support@keepup.app',
   legalEmail: 'privacy@keepup.app',
+  deletionEmail: 'delete@keepup.app',
 
   // Legal effective date shown on /terms and /privacy
   legalEffectiveDate: 'December 29, 2026',
