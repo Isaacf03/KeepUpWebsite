@@ -10,12 +10,12 @@ export const KEEPUP_CONFIG = {
   companyName: 'KeepUp',
   tagline: 'Turn daily habits into friendly challenges with your crew.',
 
-  // Store links (update appleAppStoreUrl once your App Store ID is live)
+  // Store links (placeholders until App Store & Google Play listings are live)
   appleAppStoreUrl: 'https://apps.apple.com/app/keepup/id0000000000',
   appleAppStoreLive: false, // Set to true once the real App Store listing is published
 
   googlePlayStoreUrl: 'https://play.google.com/store/apps/details?id=com.ifg.keepup',
-  googlePlayStoreLive: true, // Set to false if you want /playstore to show a Coming Soon card first
+  googlePlayStoreLive: false, // Set to true once the real Google Play listing is published
 
   // Contact & Support
   supportEmail: 'support@keepup.app',
