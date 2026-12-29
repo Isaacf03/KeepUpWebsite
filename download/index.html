@@ -3,15 +3,12 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Download KeepUp — iOS &amp; Android</title>
-    <meta name="description" content="Download KeepUp on the Apple App Store or Google Play Store." />
+    <title>Download KeepUp</title>
+    <meta name="description" content="Download KeepUp on iOS or Android." />
     <link rel="icon" type="image/png" href="../assets/brand/favicon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
+    <link href="https://fonts.googleapis.com/css2?family=Itim&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="../css/styles.css" />
   </head>
   <body>
@@ -29,10 +26,8 @@
     <main class="redirect-shell">
       <div class="redirect-card">
         <img class="redirect-mascot" src="../assets/characters/star.png" alt="Star character" />
-        <h1 id="download-heading">Get KeepUp on your phone</h1>
-        <p id="download-copy">
-          Choose your app store below to start building daily habits with your friends.
-        </p>
+        <h1 id="download-heading">Get KeepUp</h1>
+        <p id="download-copy">Pick your store below.</p>
 
         <div class="store-dock" role="group" aria-label="App stores" style="margin-top: 6px;">
           <a id="btn-ios" class="store-btn" href="../appstore/">
@@ -52,8 +47,8 @@
           </a>
         </div>
 
-        <p style="font-size: 0.9rem; margin-top: 6px;">
-          Need account help? Visit <a href="../help/" style="text-decoration: underline;">Help &amp; FAQ</a> or
+        <p style="font-size: 0.96rem; margin-top: 6px;">
+          Questions? Visit <a href="../help/" style="text-decoration: underline;">Help</a> or
           <a href="../delete-account/" style="text-decoration: underline;">Delete Account</a>.
         </p>
       </div>
@@ -67,12 +62,12 @@
       const copy = document.getElementById('download-copy');
 
       if (platform === 'ios' && KEEPUP_CONFIG.appleAppStoreLive) {
-        heading.textContent = 'Redirecting to the App Store…';
-        copy.textContent = 'Detected iOS — opening KeepUp on the Apple App Store.';
+        heading.textContent = 'Opening the App Store...';
+        copy.textContent = 'Sending you to KeepUp for iOS.';
         window.setTimeout(() => window.location.replace(KEEPUP_CONFIG.appleAppStoreUrl), 150);
       } else if (platform === 'android' && KEEPUP_CONFIG.googlePlayStoreLive) {
-        heading.textContent = 'Redirecting to Google Play…';
-        copy.textContent = 'Detected Android — opening KeepUp on Google Play.';
+        heading.textContent = 'Opening Google Play...';
+        copy.textContent = 'Sending you to KeepUp for Android.';
         window.setTimeout(() => window.location.replace(KEEPUP_CONFIG.googlePlayStoreUrl), 150);
       }
     </script>

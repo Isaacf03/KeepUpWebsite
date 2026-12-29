@@ -276,7 +276,7 @@ async function initAccountDeletion() {
   if (window.location.protocol === 'file:') {
     showBanner(
       'info',
-      'Previewing over file:// — serve this site over http:// or https:// to test Google Sign-In OAuth redirects.',
+      'Previewing over file://. Serve this site over http:// or https:// to test Google Sign-In redirects.',
     );
   }
 

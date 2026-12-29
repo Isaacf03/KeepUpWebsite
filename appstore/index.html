@@ -4,15 +4,12 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>KeepUp on the App Store</title>
-    <meta name="description" content="Redirecting to KeepUp on the Apple App Store." />
+    <meta name="description" content="KeepUp on the Apple App Store." />
     <meta name="robots" content="noindex" />
     <link rel="icon" type="image/png" href="../assets/brand/favicon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
+    <link href="https://fonts.googleapis.com/css2?family=Itim&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="../css/styles.css" />
   </head>
   <body>
@@ -30,8 +27,8 @@
     <main class="redirect-shell">
       <div class="redirect-card">
         <img class="redirect-mascot" src="../assets/characters/star.png" alt="Star character" />
-        <h1 id="redirect-title">Opening the App Store…</h1>
-        <p id="redirect-copy">Taking you straight to KeepUp on the Apple App Store.</p>
+        <h1 id="redirect-title">Opening the App Store...</h1>
+        <p id="redirect-copy">Sending you to KeepUp on the Apple App Store.</p>
         <div class="action-row" style="justify-content: center; margin-top: 6px;">
           <a id="store-cta" class="btn-pill" href="../download/">Open App Store</a>
           <a class="btn-pill btn-pill--light" href="../playstore/">Google Play instead</a>
@@ -52,9 +49,9 @@
           window.location.replace(KEEPUP_CONFIG.appleAppStoreUrl);
         }, 150);
       } else {
-        title.textContent = 'KeepUp for iOS is coming soon!';
+        title.textContent = 'iOS link coming soon';
         copy.textContent =
-          'Our Apple App Store link is a placeholder while we finish getting ready for launch. Check back soon!';
+          'We do not have the live App Store link yet. Check back once KeepUp ships on iOS.';
         cta.textContent = 'Back to KeepUp Home';
         cta.href = '../';
       }

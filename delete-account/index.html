@@ -3,18 +3,15 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Delete Account — KeepUp</title>
+    <title>Delete Account | KeepUp</title>
     <meta
       name="description"
-      content="Sign in with Google or Email to permanently delete your KeepUp account and personal data."
+      content="Sign in with Google or Email to permanently delete your KeepUp account."
     />
     <link rel="icon" type="image/png" href="../assets/brand/favicon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
+    <link href="https://fonts.googleapis.com/css2?family=Itim&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="../css/styles.css" />
     <script type="module" src="../js/site.js"></script>
     <script type="module" src="../js/delete-account.js"></script>
@@ -67,21 +64,19 @@
 
     <section class="page-hero">
       <div class="container">
-        <h1 class="comic-title comic-title--sm">Delete Your Account</h1>
-        <p>Sign in with Google or Email to permanently delete your KeepUp account and personal data.</p>
+        <h1 class="comic-title comic-title--sm">Delete Account</h1>
+        <p>Sign in with Google or Email to wipe your KeepUp account permanently.</p>
       </div>
     </section>
 
     <main class="doc-wrap">
-      <!-- Interactive Account Deletion Card -->
       <section class="doc-card" aria-labelledby="deletion-card-heading">
         <div id="status-banner" class="status-banner" role="alert" hidden style="margin-bottom: 18px;"></div>
 
-        <!-- State 1: Signed Out -->
         <div id="signed-out-view">
-          <h2 id="deletion-card-heading">Step 1: Verify your KeepUp account</h2>
+          <h2 id="deletion-card-heading">Step 1: Sign in to verify it is you</h2>
           <p>
-            To protect your account from unauthorized requests, sign in with the Google account or email address linked to your KeepUp profile.
+            Log in with the Google account or email tied to your KeepUp profile.
           </p>
 
           <div class="auth-stack">
@@ -129,9 +124,8 @@
           </div>
         </div>
 
-        <!-- State 2: Signed In & Ready to Confirm Deletion -->
         <div id="signed-in-view" hidden>
-          <h2>Step 2: Confirm permanent deletion</h2>
+          <h2>Step 2: Confirm deletion</h2>
 
           <div class="account-pill" style="margin: 16px 0 20px;">
             <div class="account-pill-meta">
@@ -144,14 +138,14 @@
           </div>
 
           <div class="callout callout--danger">
-            <strong>This action is permanent and cannot be undone.</strong> Deleting your account immediately removes your profile, login credentials, avatar &amp; closet items, Coins &amp; XP wallet, solo challenges, and personal messages.
+            <strong>There is no undo.</strong> Deleting your account wipes your profile, login, outfits, Coins, XP, solo challenges, and personal messages right away.
           </div>
 
           <div class="form-grid" style="margin-top: 18px;">
             <label class="checkbox-row">
               <input id="confirm-checkbox" type="checkbox" />
               <span>
-                I understand my KeepUp account and personal data will be permanently deleted, and any shared challenges or group chats I created will transfer to another member.
+                I understand my account and personal data will be deleted, and any shared challenges or group chats I created will transfer to another member.
               </span>
             </label>
 
@@ -173,13 +167,12 @@
                 type="button"
                 disabled
               >
-                Permanently Delete My Account
+                Delete My Account
               </button>
             </div>
           </div>
         </div>
 
-        <!-- State 3: Account Deleted Confirmation -->
         <div id="deleted-view" hidden style="text-align: center; padding: 12px 0;">
           <img
             src="../assets/characters/cloud.png"
@@ -187,41 +180,37 @@
             style="width: 110px; margin: 0 auto 14px;"
           />
           <div class="callout callout--success" style="text-align: left;">
-            <strong>Your KeepUp account has been permanently deleted.</strong> Your personal profile, credentials, solo challenges, wallet, and messages have been removed from our servers.
+            <strong>Your KeepUp account is deleted.</strong> Your profile, login, solo challenges, wallet, and personal messages have been removed.
           </div>
-          <p>We’re sad to see you go — you are always welcome back anytime.</p>
+          <p>You can always make a fresh account later if you want to jump back in.</p>
           <div class="action-row" style="justify-content: center; margin-top: 16px;">
             <a class="btn-pill" href="../">Back to KeepUp Home</a>
           </div>
         </div>
       </section>
 
-      <!-- Transparency Card (Google Play Account Deletion Policy Details) -->
       <section class="doc-card" aria-labelledby="what-happens-heading">
-        <h2 id="what-happens-heading">What happens when you delete your KeepUp account?</h2>
+        <h2 id="what-happens-heading">What gets deleted</h2>
 
-        <h3>Deleted immediately &amp; permanently</h3>
+        <h3>Removed immediately</h3>
         <ul>
-          <li>Your authentication account (Google, Apple, or Email login credentials) and active sessions.</li>
-          <li>Your profile details (display name, <code>@username</code>, birthday, phone number, email).</li>
-          <li>Your character, Closet outfits, Shop unlocks, Coins, and XP wallet.</li>
-          <li>Your solo challenges, personal habit progress logs, friend connections, and push notification tokens.</li>
-          <li>Your personal chat messages.</li>
+          <li>Your Google, Apple, or Email login credentials and active sessions.</li>
+          <li>Profile fields: display name, <code>@username</code>, birthday, phone number, email.</li>
+          <li>Character outfits, Shop items, Coins, and XP.</li>
+          <li>Solo challenges, personal logs, friend links, push tokens, and personal messages.</li>
         </ul>
 
-        <h3>Transferred to keep group experiences intact</h3>
+        <h3>Transferred to your friends</h3>
         <ul>
-          <li>If you created a <strong>shared group chat</strong> or <strong>shared challenge</strong> with friends, ownership automatically transfers to the earliest remaining participant so your friends’ shared group is not disrupted.</li>
+          <li>If you created a shared group chat or shared challenge, ownership moves to the earliest remaining member so their group keeps going.</li>
         </ul>
 
-        <h3>Using Sign in with Apple or prefer deleting in-app?</h3>
+        <h3>Using Sign in with Apple?</h3>
         <p>
-          You can also delete your account directly inside the KeepUp mobile app at any time: open <strong>Profile &rarr; Settings &rarr; Delete account</strong>.
+          Apple accounts sometimes require one last confirmation on iOS. Open <strong>Profile &rarr; Settings &rarr; Delete account</strong> inside the KeepUp app on your iPhone.
         </p>
         <p>
-          If you have trouble signing in or need assistance with a deletion request, email us at
-          <a href="mailto:support@keepup.app" data-support-email style="text-decoration: underline;">support@keepup.app</a>
-          from the email address associated with your account.
+          Need help? Email <a href="mailto:support@keepup.app" data-support-email style="text-decoration: underline;">support@keepup.app</a> from the address tied to your account.
         </p>
       </section>
     </main>
