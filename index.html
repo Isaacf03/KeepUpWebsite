@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>KeepUp — Challenge Friends &amp; Build Daily Habits Together</title>
+    <meta
+      name="description"
+      content="Challenge friends on steps, sleep, water, reading, and screen time. Earn free rewards, customize your character, and keep up together on iOS and Android."
+    />
+    <meta name="theme-color" content="#FFF3D2" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="KeepUp — Keep Up with Friends" />
+    <meta
+      property="og:description"
+      content="Turn daily habits into friendly challenges with your crew on iOS and Android."
+    />
+    <meta property="og:image" content="./assets/scenes/race-finish.jpg" />
+    <link rel="icon" type="image/png" href="./assets/brand/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
+    <script type="module" src="./js/site.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="nav-inner">
+        <a class="brand-link" href="./" aria-label="KeepUp home">
+          <img class="brand-logo" src="./assets/brand/keep-up-logo.png" alt="KeepUp" />
+        </a>
+
+        <nav aria-label="Primary">
+          <ul class="nav-links">
+            <li><a href="#habits">Features</a></li>
+            <li><a href="./help/">Help</a></li>
+            <li><a href="./terms/">Terms</a></li>
+            <li><a href="./privacy/">Privacy</a></li>
+            <li><a href="./delete-account/">Delete Account</a></li>
+          </ul>
+        </nav>
+
+        <div class="nav-actions">
+          <a class="btn-pill" href="./download/" data-smart-download>Download</a>
+          <button
+            class="menu-toggle"
+            type="button"
+            aria-label="Open menu"
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+            data-menu-toggle
+          >
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round">
+              <path d="M4 7h16M4 12h16M4 17h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-nav" class="mobile-nav" hidden data-mobile-nav>
+        <ul>
+          <li><a href="#habits">Features</a></li>
+          <li><a href="./help/">Help</a></li>
+          <li><a href="./terms/">Terms</a></li>
+          <li><a href="./privacy/">Privacy</a></li>
+          <li><a href="./delete-account/">Delete Account</a></li>
+          <li><a class="mobile-cta" href="./download/" data-smart-download>Download KeepUp</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <main>
+      <!-- Stompers-inspired Hero with KeepUp Park Meadow & Crew -->
+      <section class="hero" aria-labelledby="hero-heading">
+        <div class="hero-backdrop" aria-hidden="true"></div>
+
+        <div class="hero-content">
+          <h1 id="hero-heading" class="comic-title hero-title">
+            Keep Up<br />with Friends
+          </h1>
+          <p class="hero-subtitle">
+            Challenge friends on steps, sleep, water, reading, and screen time — and style your crew along the way.
+          </p>
+
+          <div class="store-dock" role="group" aria-label="Download KeepUp">
+            <a class="store-btn" href="./appstore/" aria-label="Download KeepUp on the App Store">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.78-.96 2.84 1.04.08 2.08-.52 2.72-1.3Z" />
+              </svg>
+              App Store
+            </a>
+            <a class="store-btn" href="./playstore/" aria-label="Get KeepUp on Google Play">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#4285F4" d="M3.6 2.4c-.3.3-.5.8-.5 1.4v16.4c0 .6.2 1.1.5 1.4l.1.1 9.2-9.2v-.2L3.7 2.3l-.1.1Z" />
+                <path fill="#34A853" d="M16 15.6 12.9 12.5v-.2L16 9.2l.1.1 3.7 2.1c1 .6 1 1.6 0 2.2l-3.7 2.1-.1-.1Z" />
+                <path fill="#FBBC05" d="M16.1 15.5 12.9 12.4 3.6 21.6c.4.4 1 .4 1.8 0l10.7-6.1Z" />
+                <path fill="#EA4335" d="M16.1 9.3 5.4 3.2c-.8-.4-1.4-.4-1.8 0l9.3 9.2 3.2-3.1Z" />
+              </svg>
+              Google Play
+            </a>
+          </div>
+
+          <div class="hero-badges">
+            <span class="hero-badge">
+              <img src="./assets/icons/steps.png" alt="" />
+              Auto-Synced Steps &amp; Sleep
+            </span>
+            <span class="hero-badge">
+              <img src="./assets/icons/friends.png" alt="" />
+              Solo &amp; Group Challenges
+            </span>
+            <span class="hero-badge">
+              <img src="./assets/icons/coin.png" alt="" />
+              100% Free Cosmetics
+            </span>
+          </div>
+        </div>
+
+        <!-- Animated KeepUp Character Trio on the Meadow -->
+        <div class="hero-stage" aria-label="KeepUp characters Cloud, Star, and Leaf competing on a daily step challenge">
+          <div class="crew-member">
+            <div class="score-bubble">
+              <span>6,490</span>
+              <span class="rank-chip rank-chip--3rd">3rd</span>
+            </div>
+            <div class="crew-sprite-wrap">
+              <img class="crew-sprite" src="./assets/characters/cloud.png" alt="Cloud character" />
+              <span class="crew-shadow" aria-hidden="true"></span>
+            </div>
+          </div>
+
+          <div class="crew-member crew-member--leader">
+            <div class="score-bubble">
+              <span>9,840</span>
+              <span class="rank-chip rank-chip--1st">1st</span>
+            </div>
+            <div class="crew-sprite-wrap">
+              <img class="crew-sprite" src="./assets/characters/star.png" alt="Star character leading the challenge" />
+              <span class="crew-shadow" aria-hidden="true"></span>
+            </div>
+          </div>
+
+          <div class="crew-member">
+            <div class="score-bubble">
+              <span>8,120</span>
+              <span class="rank-chip rank-chip--2nd">2nd</span>
+            </div>
+            <div class="crew-sprite-wrap">
+              <img class="crew-sprite" src="./assets/characters/leaf.png" alt="Leaf character" />
+              <span class="crew-shadow" aria-hidden="true"></span>
+            </div>
+          </div>
+        </div>
+
+        <a class="scroll-cue" href="#habits">
+          <span class="scroll-mouse" aria-hidden="true"></span>
+          Scroll Down
+        </a>
+      </section>
+
+      <!-- Section 1: Five Core Habit Categories -->
+      <section id="habits" class="section">
+        <div class="container">
+          <div class="section-header" data-reveal>
+            <span class="eyebrow">Daily Habits</span>
+            <h2 class="section-title">Five habits, one friendly crew</h2>
+            <p class="section-lead">
+              Start a solo streak or invite friends to the same goal. Phone-synced challenges keep every score fair automatically.
+            </p>
+          </div>
+
+          <div class="habit-grid" data-reveal>
+            <article class="habit-card">
+              <div class="habit-icon-box habit-icon-box--steps">
+                <img src="./assets/icons/steps.png" alt="Steps icon" />
+              </div>
+              <h3>Steps</h3>
+              <p>Walk 10,000 steps a day or race to 70,000 steps across the week.</p>
+              <span class="habit-tag">Apple Health &amp; Health Connect</span>
+            </article>
+
+            <article class="habit-card">
+              <div class="habit-icon-box habit-icon-box--water">
+                <img src="./assets/icons/water.png" alt="Water bottle icon" />
+              </div>
+              <h3>Water Intake</h3>
+              <p>Stay hydrated with friendly cup check-ins alongside your crew.</p>
+              <span class="habit-tag">Quick Check-In</span>
+            </article>
+
+            <article class="habit-card">
+              <div class="habit-icon-box habit-icon-box--screen">
+                <img src="./assets/icons/screen-time.png" alt="Screen time icon" />
+              </div>
+              <h3>Screen Time</h3>
+              <p>Set a daily scrolling limit and keep your screen hours low together.</p>
+              <span class="habit-tag">Screen Time &amp; Usage Access</span>
+            </article>
+
+            <article class="habit-card">
+              <div class="habit-icon-box habit-icon-box--sleep">
+                <img src="./assets/icons/sleep.png" alt="Sleep icon" />
+              </div>
+              <h3>Sleep Time</h3>
+              <p>Aim for restful nights and track your total sleep hours effortlessly.</p>
+              <span class="habit-tag">Apple Health &amp; Health Connect</span>
+            </article>
+
+            <article class="habit-card">
+              <div class="habit-icon-box habit-icon-box--reading">
+                <img src="./assets/icons/reading.png" alt="Reading book icon" />
+              </div>
+              <h3>Reading</h3>
+              <p>Turn a few pages each day and cheer each other to the finish line.</p>
+              <span class="habit-tag">Quick Check-In</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 2: Social Challenges & Race Art -->
+      <section class="section section--sage">
+        <div class="container">
+          <div class="feature-split" data-reveal>
+            <div>
+              <span class="eyebrow">Better Together</span>
+              <h2 class="section-title">Turn everyday routines into a friendly race</h2>
+              <p class="section-lead">
+                Habits stick when your friends are rooting for you. Create a custom challenge in seconds and share an invite link.
+              </p>
+
+              <ul class="feature-list">
+                <li>
+                  <img src="./assets/icons/friends.png" alt="" />
+                  <div>
+                    <strong>Group Chats &amp; Live Progress</strong>
+                    <span>See who is leading the pack, drop encouragement in chat, and celebrate milestones together.</span>
+                  </div>
+                </li>
+                <li>
+                  <img src="./assets/icons/stakes.png" alt="" />
+                  <div>
+                    <strong>Friendly Stakes &amp; Wagers</strong>
+                    <span>Add playful stakes — like loser buys coffee — to keep everyone showing up all week.</span>
+                  </div>
+                </li>
+                <li>
+                  <img src="./assets/icons/xp.png" alt="" />
+                  <div>
+                    <strong>Automatic, Fair Tracking</strong>
+                    <span>Steps, Sleep, and Screen Time pull straight from your phone so nobody has to log numbers by hand.</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+
+            <div class="feature-media">
+              <div class="feature-media-frame">
+                <img
+                  src="./assets/scenes/race-finish.jpg"
+                  alt="KeepUp characters Star, Cloud, and Leaf sprinting across a finish line"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 3: Closet & Free Reward Economy -->
+      <section class="section">
+        <div class="container">
+          <div class="closet-showcase" data-reveal>
+            <div class="phone-frame">
+              <img
+                src="./assets/scenes/closet-preview.jpg"
+                alt="KeepUp Closet screen showing customizable Star, Cloud, and Leaf outfits"
+              />
+            </div>
+
+            <div>
+              <span class="eyebrow">Style Your Crew</span>
+              <h2 class="section-title">Unlock outfits just by showing up</h2>
+              <p class="section-lead">
+                Every completed challenge earns free Coins and XP. Mix and match hoodies, bottoms, sneakers, and characters in your Closet.
+              </p>
+
+              <ul class="feature-list">
+                <li>
+                  <img src="./assets/icons/coin.png" alt="" />
+                  <div>
+                    <strong>Earn Coins from Real Progress</strong>
+                    <span>Complete daily goals and group challenges to stack coins without paying a cent.</span>
+                  </div>
+                </li>
+                <li>
+                  <img src="./assets/icons/shop.png" alt="" />
+                  <div>
+                    <strong>Fresh Drops in the Shop</strong>
+                    <span>Pick up new tops, pants, shoes, and chat backgrounds to show off your personal style.</span>
+                  </div>
+                </li>
+                <li>
+                  <img src="./assets/icons/xp.png" alt="" />
+                  <div>
+                    <strong>Star, Cloud &amp; Leaf</strong>
+                    <span>Switch between KeepUp’s hand-drawn characters and save multiple favorite outfits.</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 4: Privacy-First Tracking Promise -->
+      <section class="section section--cream">
+        <div class="container">
+          <div class="privacy-banner" data-reveal>
+            <div>
+              <span class="eyebrow">Privacy First</span>
+              <h2 class="section-title">Your phone data, always your choice</h2>
+              <p class="section-lead">
+                KeepUp only asks for health or usage permissions when you join a challenge that needs them — and you stay in full control.
+              </p>
+
+              <div class="privacy-points">
+                <div class="privacy-point">
+                  Read-only Health sync
+                  <small>Reads only steps &amp; sleep during active challenges. Never writes or modifies health records.</small>
+                </div>
+                <div class="privacy-point">
+                  Zero app-history uploads
+                  <small>Screen Time shares only daily total hours — never app names or websites visited.</small>
+                </div>
+                <div class="privacy-point">
+                  On-device Contacts only
+                  <small>Optional friend suggestions check contacts locally and never upload your address book.</small>
+                </div>
+                <div class="privacy-point">
+                  Self-service deletion
+                  <small>Delete your KeepUp account permanently anytime in the app or right here on the web.</small>
+                </div>
+              </div>
+
+              <div class="privacy-actions">
+                <a class="btn-pill btn-pill--light" href="./privacy/">Read Privacy Policy</a>
+                <a class="btn-pill btn-pill--light" href="./delete-account/">Delete Account</a>
+              </div>
+            </div>
+
+            <div class="feature-media">
+              <img
+                src="./assets/scenes/friends-crew.png"
+                alt="KeepUp crew Cloud, Star, and Leaf standing together in the grass"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 5: Bottom Download CTA -->
+      <section class="section cta-band">
+        <div class="container" data-reveal>
+          <div class="cta-card">
+            <img class="cta-crew" src="./assets/scenes/friends-crew.png" alt="KeepUp crew" />
+            <h2 class="comic-title comic-title--sm" style="font-size: clamp(2.1rem, 5vw, 3.3rem);">
+              Ready to Keep Up?
+            </h2>
+            <p class="section-lead" style="max-width: 480px; color: var(--ink);">
+              Download KeepUp on iOS or Android and invite your friends to your first challenge today.
+            </p>
+            <div class="store-dock" role="group" aria-label="Download KeepUp">
+              <a class="store-btn" href="./appstore/">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.78-.96 2.84 1.04.08 2.08-.52 2.72-1.3Z" />
+                </svg>
+                App Store
+              </a>
+              <a class="store-btn" href="./playstore/">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path fill="#4285F4" d="M3.6 2.4c-.3.3-.5.8-.5 1.4v16.4c0 .6.2 1.1.5 1.4l.1.1 9.2-9.2v-.2L3.7 2.3l-.1.1Z" />
+                  <path fill="#34A853" d="M16 15.6 12.9 12.5v-.2L16 9.2l.1.1 3.7 2.1c1 .6 1 1.6 0 2.2l-3.7 2.1-.1-.1Z" />
+                  <path fill="#FBBC05" d="M16.1 15.5 12.9 12.4 3.6 21.6c.4.4 1 .4 1.8 0l10.7-6.1Z" />
+                  <path fill="#EA4335" d="M16.1 9.3 5.4 3.2c-.8-.4-1.4-.4-1.8 0l9.3 9.2 3.2-3.1Z" />
+                </svg>
+                Google Play
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <img src="./assets/brand/keep-up-logo.png" alt="KeepUp" />
+            <p>Friendly daily habit challenges, custom characters, and group accountability on iOS and Android.</p>
+          </div>
+
+          <div class="footer-col">
+            <h4>Download</h4>
+            <ul>
+              <li><a href="./download/">Smart Download</a></li>
+              <li><a href="./appstore/">Apple App Store</a></li>
+              <li><a href="./playstore/">Google Play Store</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Support</h4>
+            <ul>
+              <li><a href="./help/">Help &amp; FAQ</a></li>
+              <li><a href="./delete-account/">Delete Account</a></li>
+              <li><a href="mailto:support@keepup.app" data-support-email>support@keepup.app</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Legal</h4>
+            <ul>
+              <li><a href="./terms/">Terms of Service</a></li>
+              <li><a href="./privacy/">Privacy Policy</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>&copy; <span data-year>2026</span> KeepUp. All rights reserved.</span>
+          <span>
+            <a href="./terms/">Terms</a> &middot;
+            <a href="./privacy/">Privacy</a> &middot;
+            <a href="./delete-account/">Account Deletion</a>
+          </span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
