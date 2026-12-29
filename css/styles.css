@@ -464,7 +464,7 @@ a {
   flex-shrink: 0;
 }
 
-/* Hero Character Trio Stage — starter selection pose locked to .hero-scene */
+/* Hero Character Trio Stage: starter selection pose locked to .hero-scene */
 .hero-stage {
   position: absolute;
   left: 50%;
@@ -650,7 +650,7 @@ a {
   margin: 0;
 }
 
-/* Challenge Category Grid — balanced centered wrap */
+/* Challenge Category Grid: balanced centered wrap */
 .habit-grid {
   display: flex;
   flex-wrap: wrap;
@@ -727,10 +727,6 @@ a {
   gap: clamp(28px, 5vw, 64px);
 }
 
-.feature-split--reverse .feature-media {
-  order: -1;
-}
-
 .feature-media-frame {
   background: var(--page-bg);
   border: 3px solid var(--ink);
@@ -786,31 +782,6 @@ a {
   display: block;
   font-size: 1.02rem;
   color: var(--muted);
-}
-
-/* Closet Preview Layout with REAL iPhone aspect ratio (390x844) */
-.closet-showcase {
-  display: grid;
-  grid-template-columns: 0.85fr 1.15fr;
-  align-items: center;
-  gap: clamp(28px, 5vw, 60px);
-}
-
-.phone-frame {
-  width: min(290px, 85%);
-  margin-inline: auto;
-  background: var(--ink);
-  padding: 11px;
-  border-radius: 40px;
-  box-shadow: 0 10px 0 var(--secondary-dark);
-}
-
-.phone-frame img {
-  width: 100%;
-  aspect-ratio: 390 / 844;
-  object-fit: cover;
-  object-position: top center;
-  border-radius: 30px;
 }
 
 /* Privacy Promise Card */
@@ -1391,9 +1362,6 @@ a {
   .feature-split,
   .privacy-banner {
     grid-template-columns: 1fr;
-  }
-  .feature-split--reverse .feature-media {
-    order: 0;
   }
   .privacy-points {
     grid-template-columns: 1fr;

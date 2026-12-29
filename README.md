@@ -41,7 +41,7 @@ Then open <http://localhost:4173>.
 
 ## Deployment
 
-Deploy the repository root directly to any static host — zero build command needed:
+Deploy the repository root directly to any static host, with zero build command needed:
 
 - **Cloudflare Pages** / **Netlify** / **Vercel**: Publish directory `.` (root)
 - **GitHub Pages**: Deploy from `main` branch `/` (root)

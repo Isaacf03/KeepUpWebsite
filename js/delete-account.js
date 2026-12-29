@@ -257,7 +257,7 @@ async function handleDeleteAccount() {
     );
   } finally {
     busy = false;
-    els.deleteBtn.textContent = 'Permanently Delete My Account';
+    els.deleteBtn.textContent = 'Delete My Account';
     updateDeleteButtonState();
   }
 }
