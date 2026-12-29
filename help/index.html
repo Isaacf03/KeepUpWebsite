@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Help &amp; FAQ — KeepUp</title>
+    <meta name="description" content="Get help with KeepUp challenges, Apple Health, Health Connect, Screen Time, and account management." />
+    <link rel="icon" type="image/png" href="../assets/brand/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/styles.css" />
+    <script type="module" src="../js/site.js"></script>
+  </head>
+  <body>
+    <header class="site-header site-header--page">
+      <div class="nav-inner">
+        <a class="brand-link" href="../" aria-label="KeepUp home">
+          <img class="brand-logo" src="../assets/brand/keep-up-logo.png" alt="KeepUp" />
+        </a>
+
+        <nav aria-label="Primary">
+          <ul class="nav-links">
+            <li><a href="../#habits">Features</a></li>
+            <li><a href="../help/" aria-current="page">Help</a></li>
+            <li><a href="../terms/">Terms</a></li>
+            <li><a href="../privacy/">Privacy</a></li>
+            <li><a href="../delete-account/">Delete Account</a></li>
+          </ul>
+        </nav>
+
+        <div class="nav-actions">
+          <a class="btn-pill" href="../download/" data-smart-download>Download</a>
+          <button
+            class="menu-toggle"
+            type="button"
+            aria-label="Open menu"
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+            data-menu-toggle
+          >
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round">
+              <path d="M4 7h16M4 12h16M4 17h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-nav" class="mobile-nav" hidden data-mobile-nav>
+        <ul>
+          <li><a href="../#habits">Features</a></li>
+          <li><a href="../help/" aria-current="page">Help</a></li>
+          <li><a href="../terms/">Terms</a></li>
+          <li><a href="../privacy/">Privacy</a></li>
+          <li><a href="../delete-account/">Delete Account</a></li>
+          <li><a class="mobile-cta" href="../download/" data-smart-download>Download KeepUp</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <section class="page-hero">
+      <div class="container">
+        <h1 class="comic-title comic-title--sm">Help &amp; FAQ</h1>
+        <p>Quick answers about challenges, health tracking, friends, and your KeepUp account.</p>
+      </div>
+    </section>
+
+    <main class="doc-wrap">
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>How do Steps, Sleep, and Screen Time challenges track automatically?</summary>
+          <div class="faq-body">
+            <p>
+              KeepUp only asks for tracking permissions when you create, join, or connect a challenge that uses them:
+            </p>
+            <ul>
+              <li><strong>Steps &amp; Sleep:</strong> Read-only sync via Apple Health on iOS or Health Connect on Android.</li>
+              <li><strong>Screen Time:</strong> Daily total usage hours via Apple Screen Time on iOS or Usage Access on Android — never individual app names or websites.</li>
+              <li><strong>Water &amp; Reading:</strong> Logged with quick manual check-ins inside the app.</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>How do I invite friends to a challenge?</summary>
+          <div class="faq-body">
+            <p>
+              When creating a challenge, switch the mode to <strong>Friends</strong> and select friends from your crew or share an invite link directly. Friends can also add you by your unique <strong>@username</strong>.
+            </p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>Does KeepUp upload my phone contacts?</summary>
+          <div class="faq-body">
+            <p>
+              No. If you opt in to friend suggestions in the Friends tab, KeepUp checks contact names strictly on your device and never uploads your address book to our servers. You can also control whether you appear in friend suggestions from <strong>Profile &rarr; Settings</strong>.
+            </p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>Are Coins, XP, and Closet outfits free?</summary>
+          <div class="faq-body">
+            <p>
+              Yes! You earn Coins and XP by completing challenges and milestones, then spend them in the Shop and Closet to unlock characters, tops, bottoms, shoes, and chat backgrounds.
+            </p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>How do I pause tracking or revoke permissions?</summary>
+          <div class="faq-body">
+            <p>
+              You can pause tracking on a challenge anytime, or revoke access in Apple Health, Health Connect, Apple Screen Time, or Android Settings. Revoking permission stops future reads without deleting progress already recorded on a challenge.
+            </p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>How do I delete my KeepUp account?</summary>
+          <div class="faq-body">
+            <p>
+              You can permanently delete your account right inside the app under <strong>Profile &rarr; Settings &rarr; Delete account</strong>, or directly on the web using Google Sign-In or Email on our <a href="../delete-account/" style="text-decoration: underline;">Account Deletion page</a>.
+            </p>
+          </div>
+        </details>
+      </div>
+
+      <div class="doc-card" style="margin-top: 28px; text-align: center;">
+        <h2>Still need a hand?</h2>
+        <p>
+          Send us a note anytime and we will get back to you as soon as we can.
+        </p>
+        <div class="action-row" style="justify-content: center; margin-top: 16px;">
+          <a class="btn-pill btn-pill--gold" href="mailto:support@keepup.app" data-support-email>support@keepup.app</a>
+          <a class="btn-pill btn-pill--light" href="../delete-account/">Delete Account</a>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-bottom" style="padding-top: 0;">
+          <span>&copy; <span data-year>2026</span> KeepUp. All rights reserved.</span>
+          <span>
+            <a href="../">Home</a> &middot;
+            <a href="../terms/">Terms</a> &middot;
+            <a href="../privacy/">Privacy</a> &middot;
+            <a href="../delete-account/">Account Deletion</a>
+          </span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

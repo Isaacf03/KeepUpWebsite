@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy Policy — KeepUp</title>
+    <meta
+      name="description"
+      content="How KeepUp collects, uses, protects, and deletes your personal, health, and screen time data."
+    />
+    <link rel="icon" type="image/png" href="../assets/brand/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/styles.css" />
+    <script type="module" src="../js/site.js"></script>
+  </head>
+  <body>
+    <header class="site-header site-header--page">
+      <div class="nav-inner">
+        <a class="brand-link" href="../" aria-label="KeepUp home">
+          <img class="brand-logo" src="../assets/brand/keep-up-logo.png" alt="KeepUp" />
+        </a>
+
+        <nav aria-label="Primary">
+          <ul class="nav-links">
+            <li><a href="../#habits">Features</a></li>
+            <li><a href="../help/">Help</a></li>
+            <li><a href="../terms/">Terms</a></li>
+            <li><a href="../privacy/" aria-current="page">Privacy</a></li>
+            <li><a href="../delete-account/">Delete Account</a></li>
+          </ul>
+        </nav>
+
+        <div class="nav-actions">
+          <a class="btn-pill" href="../download/" data-smart-download>Download</a>
+          <button
+            class="menu-toggle"
+            type="button"
+            aria-label="Open menu"
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+            data-menu-toggle
+          >
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round">
+              <path d="M4 7h16M4 12h16M4 17h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-nav" class="mobile-nav" hidden data-mobile-nav>
+        <ul>
+          <li><a href="../#habits">Features</a></li>
+          <li><a href="../help/">Help</a></li>
+          <li><a href="../terms/">Terms</a></li>
+          <li><a href="../privacy/" aria-current="page">Privacy</a></li>
+          <li><a href="../delete-account/">Delete Account</a></li>
+          <li><a class="mobile-cta" href="../download/" data-smart-download>Download KeepUp</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <section class="page-hero">
+      <div class="container">
+        <h1 class="comic-title comic-title--sm">Privacy Policy</h1>
+        <p>Your phone data, your choice. Plain-English details on what KeepUp accesses and how we protect it.</p>
+        <span class="page-meta">Effective Date: <span data-effective-date>December 29, 2026</span></span>
+      </div>
+    </section>
+
+    <main class="doc-wrap">
+      <article class="doc-card">
+        <div class="callout callout--sage">
+          <strong>Short version:</strong> KeepUp does <strong>not</strong> sell your personal or health data, does <strong>not</strong> serve third-party ads, never uploads your contacts, never uploads individual app names from Screen Time, and lets you permanently delete your account anytime in the app or <a href="../delete-account/" style="text-decoration: underline;">right here on the web</a>.
+        </div>
+
+        <h2>1. Information You Provide</h2>
+        <ul>
+          <li><strong>Account &amp; Profile Details:</strong> Name, unique username (<code>@handle</code>), email address, birthday, optional phone number used during account setup, and sign-in provider identifier (Email, Google Sign-In, or Sign in with Apple).</li>
+          <li><strong>Challenges, Social &amp; Chat:</strong> Challenges you create or join, manual habit logs (such as water cups or reading pages), friend connections, blocked accounts, character &amp; closet customizations, Coins/XP balances, and messages sent in direct or group chats.</li>
+          <li><strong>Device Push Tokens:</strong> If you enable notifications, we store your device push token so we can notify you about messages and challenge updates.</li>
+        </ul>
+
+        <h2>2. Health Data (Apple Health &amp; Android Health Connect)</h2>
+        <p>
+          KeepUp asks for health permissions <strong>only</strong> when you create, join, or connect a <strong>Steps</strong> or <strong>Sleep Time</strong> challenge.
+        </p>
+        <ul>
+          <li><strong>Strictly Read-Only:</strong> KeepUp reads only your step count or sleep duration for the active challenge window. KeepUp never writes to or modifies your Apple Health or Health Connect records.</li>
+          <li><strong>Minimal Scope:</strong> KeepUp never requests access to heart rate, GPS location, medical records, or unrelated health metrics.</li>
+          <li><strong>Shared Only With Challenge Members:</strong> Only the total steps or sleep hours recorded during your active challenge window are sent to KeepUp’s backend and shown to participants of that challenge.</li>
+          <li><strong>Limited Use Commitment:</strong> Information obtained through Apple Health (HealthKit) or Android Health Connect is used exclusively to provide and display your KeepUp challenge progress. It is <strong>never</strong> sold, shared with data brokers, or used for advertising, marketing, or credit/insurance profiling.</li>
+        </ul>
+
+        <h2>3. Screen Time &amp; Usage Access</h2>
+        <p>
+          When you participate in a <strong>Screen Time</strong> challenge, KeepUp uses Apple Screen Time (Family Controls) on iOS or Usage Access on Android to measure your daily total phone usage against your challenge limit.
+        </p>
+        <ul>
+          <li>Only your <strong>daily total usage hours</strong> are synced to KeepUp’s backend and visible to members of that challenge.</li>
+          <li><strong>Individual app names, websites visited, and app-by-app activity are never uploaded</strong> to KeepUp’s servers.</li>
+        </ul>
+
+        <h2>4. Contacts (Strictly On-Device)</h2>
+        <p>
+          If you optionally enable friend suggestions in the Friends tab, KeepUp checks contact names <strong>only on your device</strong> to help match friends. Your contacts list is <strong>never</strong> uploaded to or stored on KeepUp’s servers.
+        </p>
+
+        <h2>5. How We Store &amp; Process Data</h2>
+        <p>We use trusted infrastructure providers to operate KeepUp reliably and securely:</p>
+        <ul>
+          <li><strong>Supabase:</strong> Authentication, encrypted database storage with Row Level Security (RLS), file storage, and serverless Edge Functions.</li>
+          <li><strong>Google &amp; Apple Sign-In:</strong> Used only when you choose to authenticate with Google or Apple.</li>
+          <li><strong>Push Notification Delivery (Apple APNs, Firebase/Android, Expo):</strong> Used solely to deliver notifications you opt into.</li>
+        </ul>
+
+        <h2>6. Revoking Permissions Anytime</h2>
+        <p>
+          You can pause tracking on a challenge inside KeepUp or revoke Apple Health, Health Connect, Screen Time, Usage Access, Contacts, or Notification permissions in your device’s Settings at any time. Revoking tracking access stops future reads without erasing progress already recorded on an active challenge.
+        </p>
+
+        <h2>7. Data Retention &amp; Account Deletion</h2>
+        <p>
+          We retain your account data only while your account is active. You can permanently delete your account at any time in two ways:
+        </p>
+        <ol>
+          <li><strong>In the KeepUp app:</strong> Open <strong>Profile &rarr; Settings &rarr; Delete account</strong>.</li>
+          <li><strong>On the web (including Google Sign-In accounts):</strong> Visit our <a href="../delete-account/" style="text-decoration: underline;">Account Deletion page</a>, sign in to verify your identity, and confirm deletion.</li>
+        </ol>
+        <p>When you delete your account:</p>
+        <ul>
+          <li><strong>Immediately &amp; permanently deleted:</strong> Your authentication credentials (and Sign in with Apple grant revocation where applicable), profile, username, character/closet data, Coins &amp; XP wallet, solo challenges, personal progress, push tokens, and personal messages.</li>
+          <li><strong>Transferred to keep friend groups working:</strong> Shared group chats and shared challenges you created automatically transfer ownership to the earliest remaining participant rather than breaking active groups for your friends.</li>
+        </ul>
+
+        <h2>8. Children’s Privacy</h2>
+        <p>
+          KeepUp is not directed to children under 13, and we do not knowingly collect personal information from anyone under 13. If you believe a child under 13 has provided personal information to KeepUp, please contact us so we can delete it promptly.
+        </p>
+
+        <h2>9. Security &amp; Your Privacy Rights</h2>
+        <p>
+          We protect data in transit using HTTPS/TLS and restrict database access using per-user Row Level Security policies. Depending on where you live (such as the EEA, UK, or California), you may have rights to access, correct, export, or delete your personal data. You can exercise deletion directly via our <a href="../delete-account/" style="text-decoration: underline;">Account Deletion page</a> or contact us for assistance.
+        </p>
+
+        <h2>10. Contact Us</h2>
+        <p>
+          For any privacy questions or requests, email us at
+          <a href="mailto:privacy@keepup.app" data-legal-email style="text-decoration: underline;">privacy@keepup.app</a>
+          or <a href="mailto:support@keepup.app" data-support-email style="text-decoration: underline;">support@keepup.app</a>.
+        </p>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-bottom" style="padding-top: 0;">
+          <span>&copy; <span data-year>2026</span> KeepUp. All rights reserved.</span>
+          <span>
+            <a href="../">Home</a> &middot;
+            <a href="../help/">Help</a> &middot;
+            <a href="../terms/">Terms</a> &middot;
+            <a href="../delete-account/">Account Deletion</a>
+          </span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

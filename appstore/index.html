@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>KeepUp on the App Store</title>
+    <meta name="description" content="Redirecting to KeepUp on the Apple App Store." />
+    <meta name="robots" content="noindex" />
+    <link rel="icon" type="image/png" href="../assets/brand/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header site-header--page">
+      <div class="nav-inner">
+        <a class="brand-link" href="../" aria-label="KeepUp home">
+          <img class="brand-logo" src="../assets/brand/keep-up-logo.png" alt="KeepUp" />
+        </a>
+        <div class="nav-actions">
+          <a class="btn-pill btn-pill--light" href="../">Back to Home</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="redirect-shell">
+      <div class="redirect-card">
+        <img class="redirect-mascot" src="../assets/characters/star.png" alt="Star character" />
+        <h1 id="redirect-title">Opening the App Store…</h1>
+        <p id="redirect-copy">Taking you straight to KeepUp on the Apple App Store.</p>
+        <div class="action-row" style="justify-content: center; margin-top: 6px;">
+          <a id="store-cta" class="btn-pill" href="../download/">Open App Store</a>
+          <a class="btn-pill btn-pill--light" href="../playstore/">Google Play instead</a>
+        </div>
+      </div>
+    </main>
+
+    <script type="module">
+      import { KEEPUP_CONFIG } from '../js/config.js';
+
+      const title = document.getElementById('redirect-title');
+      const copy = document.getElementById('redirect-copy');
+      const cta = document.getElementById('store-cta');
+
+      if (KEEPUP_CONFIG.appleAppStoreLive && KEEPUP_CONFIG.appleAppStoreUrl) {
+        cta.href = KEEPUP_CONFIG.appleAppStoreUrl;
+        window.setTimeout(() => {
+          window.location.replace(KEEPUP_CONFIG.appleAppStoreUrl);
+        }, 150);
+      } else {
+        title.textContent = 'KeepUp for iOS is coming soon!';
+        copy.textContent =
+          'Our Apple App Store listing is getting its final polish. Check back shortly, or get KeepUp on Android via Google Play.';
+        cta.textContent = 'Back to KeepUp Home';
+        cta.href = '../';
+      }
+    </script>
+  </body>
+</html>
