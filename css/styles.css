@@ -350,7 +350,7 @@ a {
   align-items: center;
   text-align: center;
   padding: 40px 0 0;
-  background: linear-gradient(180deg, var(--page-bg) 0%, #f4f7ef 100%);
+  background: var(--page-bg);
   overflow: hidden;
 }
 
@@ -370,7 +370,7 @@ a {
   position: relative;
   width: 100%;
   overflow: hidden;
-  margin-top: 28px;
+  margin-top: 22px;
 }
 
 .hero-scene {
@@ -378,7 +378,7 @@ a {
   left: 50%;
   transform: translateX(-50%);
   width: max(100%, 760px);
-  aspect-ratio: 1800 / 680;
+  aspect-ratio: 1800 / 720;
 }
 
 .hero-meadow-img {
@@ -390,13 +390,15 @@ a {
   pointer-events: none;
   user-select: none;
   z-index: 0;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.05) 14%, black 52%, black 88%, transparent 100%);
+  mask-image: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.05) 14%, black 52%, black 88%, transparent 100%);
 }
 
 .hero-meadow-fade {
   position: absolute;
   inset: 0 0 auto 0;
-  height: 30%;
-  background: linear-gradient(180deg, #f4f7ef 0%, rgba(244, 247, 239, 0.72) 40%, rgba(244, 247, 239, 0) 100%);
+  height: 44%;
+  background: linear-gradient(180deg, var(--page-bg) 0%, rgba(255, 253, 247, 0.85) 28%, rgba(255, 253, 247, 0) 100%);
   pointer-events: none;
   z-index: 1;
 }
