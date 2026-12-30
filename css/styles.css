@@ -1399,15 +1399,24 @@ a {
     margin-top: 8px;
   }
   .habit-grid {
-    gap: 12px;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    gap: 14px;
+    margin-inline: -20px;
+    padding: 4px 20px 14px;
+    scrollbar-width: none;
   }
-  .habit-card {
-    flex: 1 1 calc(50% - 8px);
-    max-width: none;
+  .habit-grid::-webkit-scrollbar {
+    display: none;
   }
+  .habit-card,
   .habit-card:last-child {
-    flex: 1 1 100%;
-    max-width: 320px;
+    flex: 0 0 76%;
+    max-width: 280px;
+    scroll-snap-align: center;
   }
   .store-dock {
     width: 100%;
