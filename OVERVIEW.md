@@ -15,16 +15,35 @@ Last Updated: December 30, 2026
 Standard developer identification statement used across legal documents and footers:
 > "KeepUp is developed and operated by Isaac Fajardo Gregorio, an independent software developer using the IFG brand."
 
-## 2. Non-Monetary App & Google Play Store Model
+## 2. Platform Monetization Model (Matched 1:1 to `KeepUp` App Codebase)
 
-- **No Direct In-App Sales:** KeepUp does **not** sell virtual currency, digital items, passes, or subscriptions directly inside the application, and never collects or stores payment card or banking credentials.
-- **Strictly Non-Monetary Google Play Release:** The Google Play Store version of KeepUp is completely **non-monetary**—there are no paid Coin packs, paid seasonal passes, or paid subscriptions. All virtual Coins, XP, characters, outfits, and chat backgrounds/themes are earned free through habit challenge participation and milestones and hold zero real-world monetary value.
-- **Non-Monetary Friendly Stakes Only:** Optional friendly stakes text in challenges (e.g., bragging rights or buying coffee) is strictly informal and social; KeepUp never facilitates, escrows, or processes real-money wagering, gambling, or cash prizes.
-- **Future Store-Billing Safeguard:** The Terms of Service (`/terms/`), Privacy Policy (`/privacy/`), and Help Center (`/help/`) accurately state that KeepUp sells nothing directly in the app and is non-monetary on Google Play, while clarifying that if optional platform store-billed features are ever introduced on a supported app store in the future, billing, restoration, cancellation, and refund rules would be handled exclusively through Apple App Store In-App Purchase or Google Play Billing.
+- **Free Core Experience (iOS & Android):** KeepUp's daily habit challenges (Steps, Water Intake, Screen Time, Sleep Time, Reading), social group chats, free seasonal reward track, and earned Coin/XP progression are free to use on all platforms.
+- **iOS (Apple App Store In-App Purchases):**
+  - Offers optional paid digital items billed exclusively through **Apple App Store In-App Purchase**:
+    1. **Consumable Coin Packs** (`100`, `600`, `1,500`, `3,200`, and `8,500` Coins in `Shop → Extras`).
+    2. **Non-Renewing Seasonal Pro Pass** (`keepup_pass_season1` / `Pro Pass Ticket`, billed once per active season to unlock the premium seasonal reward track; **does not auto-renew**).
+    3. **Purchase Restoration & Refunds:** `Restore Purchases` is available on the Pro Pass dialog and in `Profile → Settings → Subscription`; refunds are handled by Apple at `https://reportaproblem.apple.com`.
+- **Android / Google Play (Strictly Non-Monetary):**
+  - The Google Play version of KeepUp is completely **non-monetary**: Android sells no paid Coin packs, no paid passes, and no paid subscriptions (`com.android.vending.BILLING` is blocked in `app.json`, and `isPaidPurchasesSupportedPlatform('android') === false`).
+- **No Direct Payment Card Collection & Anti-Gambling:** KeepUp never collects credit card or banking credentials directly, and optional friendly stakes descriptions in challenges are strictly informal/non-monetary (no gambling, wagering, escrow, or cash prizes).
 
-## 3. Official Contact Email Mapping
+## 3. Terms of Service & Apple Standard EULA Alignment
 
-KeepUp maintains three active `@thekeepupapp.com` addresses (configured centrally in `js/config.js` and hydrated via `js/site.js`, with zero internal Gmail addresses exposed publicly):
+- `/terms/` is titled **Terms of Service** (not a custom EULA).
+- For iOS/iPadOS downloads from the Apple App Store, `/terms/` explicitly references **Apple's Standard Licensed Application End User License Agreement (Apple Standard EULA)** (`https://www.apple.com/legal/internet-services/itunes/dev/stdeula/`) for the iOS application installation license, without redundant custom EULA Schedule 2 clauses, while preserving KeepUp's service-specific account rules, UGC/moderation standards, virtual currency rules, iOS purchase/restoration/refund disclosures, intellectual property protections, wellness disclaimers, California governing law, and liability limitations.
+
+## 4. Security-Conscious Vendor-Agnostic Disclosures & Shipped Data Practices
+
+- **Vendor-Agnostic Service Provider Categories:** Public-facing pages (`/privacy/`, `/terms/`, `/help/`, `/delete-account/`) disclose service providers strictly by **functional category** (cloud database/auth/compute/storage infrastructure, push notification routing providers, iOS purchase-validation/entitlement providers, and static website/CDN/font delivery providers) rather than exposing internal backend vendor names, naming only user-facing platform integrations (**Apple** and **Google**) that users directly sign into or authorize.
+- **No Unshipped Analytics Claims:** Verified against `KeepUp/package.json` and `KeepUp/legalstuff.md` that no third-party product-analytics SDK (e.g., PostHog) is shipped in the current app binary or website; `/privacy/` and `/terms/` make zero unshipped analytics claims.
+- **Verified App Data Practices Covered:**
+  - Regional minimum age (13+ globally; 14–16+ in higher digital-consent regions), Apple Declared Age Range & Google Play Age Signals + neutral birthday fallback (no raw underage DOB stored; 30s local non-PII US retry cooldown).
+  - Contextual read-only Apple HealthKit & Google Health Connect totals (Steps & Sleep) with Limited Use compliance.
+  - Contextual aggregate daily Screen Time / Usage Access hours only (no app names or websites uploaded).
+  - Strictly on-device RAM Contacts matching (`WRITE_CONTACTS` blocked; address books never uploaded).
+  - Multi-surface Report & Block controls (chats, friend requests, recommendations, username search, challenge invites/join links, and shared challenges) with 24-hour moderation review target.
+
+## 5. Official Contact Email Mapping
 
 | Email Address | Purpose & Mapped Pages |
 | --- | --- |
@@ -32,22 +51,12 @@ KeepUp maintains three active `@thekeepupapp.com` addresses (configured centrall
 | `privacy@thekeepupapp.com` | Privacy Policy (`/privacy/`), privacy inquiries, child-privacy notices, personal data access requests, and applicable regional privacy rights (CCPA/CPRA, GDPR/UK GDPR) |
 | `delete@thekeepupapp.com` | Account Deletion page (`/delete-account/`) and supplemental email account/data deletion assistance (processed within 7 days; supplements immediate in-app and self-service web deletion) |
 
-## 4. Store Submission URLs
+## 6. Store Submission URLs
 
 | Store Field | Production URL |
 | --- | --- |
 | **Marketing / Website URL** | `https://www.thekeepupapp.com/` |
 | **Support URL** (App Store Connect & Google Play) | `https://www.thekeepupapp.com/help/` |
 | **Privacy Policy URL** (App Store Connect & Google Play) | `https://www.thekeepupapp.com/privacy/` |
-| **Terms of Service / Custom EULA URL** | `https://www.thekeepupapp.com/terms/` |
+| **Terms of Service URL** (App Description / Links; select Apple Standard EULA in App Store Connect) | `https://www.thekeepupapp.com/terms/` |
 | **Web Account Deletion URL** (Google Play Data Safety) | `https://www.thekeepupapp.com/delete-account/` |
-
-## 5. Mobile Repository Cross-Check Checklist
-
-Before final store submission, verify alignment with the mobile application repository:
-1. **Non-Monetary / Free Distribution Settings:** Confirm Google Play Console pricing & distribution is set to **Free** with `"Contains in-app purchases"` unchecked/false for the non-monetary Play Store build (and confirm RevenueCat or IAP SDKs are disabled/inactive in non-monetary builds so Google Play Data Safety does not need purchase-history declarations).
-2. **Analytics / Diagnostics SDKs:** Confirm any product diagnostics SDK (such as PostHog) in the mobile build operates anonymously without linking `email`, `@username`, health/screen-time totals, or chat content.
-3. **Push Notification Routing:** Confirm whether push tokens route via Expo Push Service alongside APNs/FCM as disclosed in `/privacy/`.
-4. **In-App Contact Emails & Legal URLs:** Confirm mobile app Settings, Help, Privacy, Moderation, and Delete Account screens link to `https://www.thekeepupapp.com/terms/`, `https://www.thekeepupapp.com/privacy/`, `https://www.thekeepupapp.com/help/`, and use `support@`, `privacy@`, and `delete@` consistently.
-5. **Supabase Auth Redirect URLs:** Confirm `https://www.thekeepupapp.com/delete-account/` and `https://thekeepupapp.com/delete-account/` are registered in **Supabase Dashboard → Authentication → URL Configuration → Redirect URLs**.
-6. **Live Store Links (`js/config.js`):** Once published, update `appleAppStoreUrl` (replacing placeholder `id0000000000`) and set `appleAppStoreLive: true` and `googlePlayStoreLive: true`.
