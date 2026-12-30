@@ -1,8 +1,6 @@
 # KeepUp Website
 
-Static marketing, store-redirect, legal, support, and self-service account deletion website for the **KeepUp** mobile app (`com.ifg.keepup`).
-
-KeepUp is developed and operated by **Isaac Fajardo Gregorio**, an independent software developer using the **IFG** brand.
+Static marketing, store-redirect, legal, support, and self-service account deletion website for the **KeepUp** mobile app (`com.ifg.keepup`, developed under the **IFG** brand).
 
 - **Production Website:** `https://www.thekeepupapp.com/`
 - **Official Contact Emails:**

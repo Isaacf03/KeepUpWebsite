@@ -12,8 +12,7 @@ Last Updated: December 30, 2026
 - **Copyright Notice:** `© 2026 Isaac Fajardo Gregorio (IFG)`
 - **Canonical Website:** `https://www.thekeepupapp.com/`
 
-Standard developer identification statement used across legal documents and footers:
-> "KeepUp is developed and operated by Isaac Fajardo Gregorio, an independent software developer using the IFG brand."
+- **Legal Placement (Low-Profile Option 1):** General marketing, Help, Accessibility, redirect/404 pages, `<meta>` tags, `js/config.js`, and all site footers use **KeepUp** / **IFG** without displaying the developer's personal name; the individual legal operator/controller identity (`Isaac Fajardo Gregorio`, independent software developer using the IFG brand, not an incorporated company or LLC) appears **only once** in a subtle muted footer note at the bottom of `/terms/`, `/privacy/`, and `/delete-account/` for contract, GDPR controller, and store-review compliance.
 
 ## 2. Platform Monetization Model (Matched 1:1 to `KeepUp` App Codebase)
 

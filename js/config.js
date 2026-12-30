@@ -1,19 +1,14 @@
 /**
  * KeepUp Website Configuration
  * ----------------------------
- * Update store URLs, contact info, or Supabase settings in this single file.
+ * Update store URLs, contact info, or backend auth settings in this single file.
  * All pages (landing page, /appstore, /playstore, /download, /terms, /privacy,
  * /accessibility, /help, and /delete-account) read from here automatically.
- *
- * Developer identity: KeepUp is developed and operated by Isaac Fajardo Gregorio,
- * an independent software developer using the IFG brand (not a corporation or LLC).
  */
 export const KEEPUP_CONFIG = {
   appName: 'KeepUp',
-  developerName: 'Isaac Fajardo Gregorio',
   developerBrand: 'IFG',
-  // Kept for backward compatibility; IFG is an independent developer brand, not a corporate entity.
-  companyName: 'Isaac Fajardo Gregorio (IFG)',
+  companyName: 'IFG',
   websiteUrl: 'https://www.thekeepupapp.com/',
   tagline: 'Turn daily habits into friendly challenges with your crew.',
 
@@ -38,8 +33,6 @@ export const KEEPUP_CONFIG = {
 
   // Public Supabase client credentials (safe to expose in static web apps;
   // protected by Row Level Security and authenticated JWT verification).
-  // Ensure https://www.thekeepupapp.com/delete-account/ (and non-www if needed)
-  // is listed in Supabase Auth -> URL Configuration -> Redirect URLs.
   supabaseUrl: 'https://vbqdlldxwjiuotgiicoi.supabase.co',
   supabasePublishableKey: 'sb_publishable_7VPKdbXGFDTPfxXGz9dm-Q_HJW1JM-n',
 };
