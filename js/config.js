@@ -18,9 +18,9 @@ export const KEEPUP_CONFIG = {
   googlePlayStoreLive: false, // Set to true once the real Google Play listing is published
 
   // Contact & Support (placeholders until real inboxes are live)
-  supportEmail: 'support@keepup.app',
-  legalEmail: 'privacy@keepup.app',
-  deletionEmail: 'delete@keepup.app',
+  supportEmail: 'support@thekeepupapp.com',
+  legalEmail: 'privacy@thekeepupapp.com',
+  deletionEmail: 'delete@thekeepupapp.com',
 
   // Legal effective date shown on /terms and /privacy
   legalEffectiveDate: 'December 29, 2026',
