@@ -6,7 +6,7 @@
     <title>Privacy Policy | KeepUp</title>
     <meta
       name="description"
-      content="KeepUp Privacy Policy covering account data, age assurance, Apple Health, Health Connect, Screen Time, RevenueCat, PostHog, and permanent account deletion."
+      content="KeepUp Privacy Policy covering account data, age assurance, Apple Health, Health Connect, Screen Time, purchases, anonymous analytics, and permanent account deletion."
     />
     <link rel="icon" type="image/png" href="../assets/brand/favicon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -119,7 +119,7 @@
           <li>
             <strong>Optional Screen Time Daily Totals</strong>
             <ul>
-              <li>KeepUp requests <strong>Apple Screen Time</strong> (<code>FamilyControls</code> / <code>DeviceActivity</code> on iOS) or <strong>Usage Access</strong> (<code>PACKAGE_USAGE_STATS</code> on Android) only when you join or connect a <strong>Screen Time</strong> challenge.</li>
+              <li>KeepUp requests <strong>Apple Screen Time</strong> (on iOS) or <strong>Usage Access</strong> (on Android) only when you join or connect a <strong>Screen Time</strong> challenge.</li>
               <li>Only your aggregate daily screen-time duration is synced to update challenge progress with members of that challenge. Individual app names, websites visited, notifications, and per-app activity histories remain on your device and are <strong>never uploaded</strong>.</li>
             </ul>
           </li>
@@ -144,35 +144,35 @@
           </li>
         </ol>
 
-        <h2>3. In-App Purchases (RevenueCat) &amp; Anonymous Usage Analytics (PostHog)</h2>
+        <h2>3. In-App Purchases &amp; Anonymous Usage Analytics</h2>
         <ol>
           <li>
-            <strong>In-App Purchases &amp; Spending Tracking (RevenueCat)</strong>
+            <strong>In-App Purchases &amp; Entitlement Verification</strong>
             <ul>
               <li>Optional paid digital items (such as Pro Pass seasonal tickets and Coin Packs) are billed directly through <strong>Apple App Store</strong> or <strong>Google Play</strong>. KeepUp never receives or stores your payment card, bank, Apple Pay, or Google Pay credentials.</li>
-              <li>KeepUp uses <strong>RevenueCat</strong> to validate app-store purchase receipts, manage digital entitlements, and track in-app purchase transactions and spending status.</li>
+              <li>KeepUp uses third-party purchase-validation and entitlement management service providers to verify app-store purchase receipts, manage digital entitlements, and track purchase transactions.</li>
             </ul>
           </li>
           <li>
-            <strong>Anonymous App Usage Analytics (PostHog)</strong>
+            <strong>Anonymous App Usage Analytics</strong>
             <ul>
-              <li>KeepUp uses <strong>PostHog</strong> to measure aggregate app usage, feature performance, and stability (such as screen views, button interactions, and error diagnostics).</li>
-              <li>PostHog analytics are configured <strong>anonymously and are NOT tied to your personal identity</strong>: usage events are never linked to your email address, real name, <code>@username</code>, health totals, screen-time totals, or chat messages, and are never used for cross-app tracking or third-party advertising.</li>
+              <li>KeepUp uses privacy-preserving product analytics providers to measure aggregate app usage, feature performance, and stability (such as screen views, button interactions, and error diagnostics).</li>
+              <li>Product usage analytics are collected <strong>anonymously and are NOT tied to your personal identity</strong>: usage events are never linked to your email address, real name, <code>@username</code>, health totals, screen-time totals, or chat messages, and are never used for cross-app tracking or third-party advertising.</li>
             </ul>
           </li>
         </ol>
 
         <h2>4. How Data Is Stored, Protected &amp; Shared</h2>
         <p>
-          Account, challenge, and chat records are hosted on <strong>Supabase</strong> with HTTPS/TLS encryption in transit, PostgreSQL Row-Level Security (RLS), and encrypted native token storage (<code>Expo SecureStore</code> on iOS and Android).
+          Account, challenge, and chat records are transmitted over encrypted connections (HTTPS/TLS), protected with strict server-side access controls, and paired with encrypted credential storage on your device.
         </p>
-        <p>We share data only with service providers acting on our instructions to operate KeepUp:</p>
+        <p>We share data only with trusted service providers acting on our instructions to operate KeepUp, strictly within the following categories:</p>
         <ul>
-          <li><strong>Supabase</strong> (authentication, database, edge functions, and asset storage)</li>
-          <li><strong>Apple &amp; Google</strong> (federated sign-in, OS push notification transport, and app-store billing)</li>
-          <li><strong>Expo Push Service</strong> (push notification routing)</li>
-          <li><strong>RevenueCat</strong> (in-app purchase receipt verification, entitlement management, and spending tracking)</li>
-          <li><strong>PostHog</strong> (anonymous, non-identified app usage analytics)</li>
+          <li><strong>Cloud Infrastructure, Authentication &amp; Storage Providers</strong> (hosting accounts, databases, backend functions, and game assets)</li>
+          <li><strong>Apple &amp; Google Platform Services</strong> (federated sign-in, OS push notification transport, and app-store billing)</li>
+          <li><strong>Push Notification Delivery Providers</strong> (routing opt-in device alerts)</li>
+          <li><strong>In-App Purchase Validation &amp; Entitlement Providers</strong> (verifying store receipts, managing digital entitlements, and tracking purchase history)</li>
+          <li><strong>Anonymous Product Analytics Providers</strong> (processing non-identified app usage and stability diagnostics)</li>
         </ul>
         <p>
           We may also disclose information when required by applicable law, valid legal process, or to protect the immediate safety of users (including child-safety obligations).
