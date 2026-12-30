@@ -102,6 +102,26 @@ a {
   border: 0;
 }
 
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 100;
+  background: var(--ink);
+  color: var(--page-bg);
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: 1.05rem;
+  padding: 12px 18px;
+  border-radius: 0 0 12px 0;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  left: 0;
+  top: 0;
+}
+
 .container {
   width: min(var(--container), calc(100% - 40px));
   margin-inline: auto;

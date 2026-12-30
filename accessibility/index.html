@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Accessibility Statement | KeepUp</title>
+    <meta name="description" content="Accessibility commitment and contact details for the KeepUp website." />
+    <link rel="icon" type="image/png" href="../assets/brand/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Itim&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/styles.css" />
+    <script type="module" src="../js/site.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header site-header--page">
+      <div class="nav-inner">
+        <a class="brand-link" href="../" aria-label="KeepUp home">
+          <img class="brand-logo" src="../assets/brand/keep-up-logo.png" alt="KeepUp" />
+        </a>
+
+        <nav aria-label="Primary">
+          <ul class="nav-links">
+            <li><a href="../#habits">Features</a></li>
+            <li><a href="../help/">Help</a></li>
+            <li><a href="../terms/">Terms</a></li>
+            <li><a href="../privacy/">Privacy</a></li>
+            <li><a href="../delete-account/">Delete Account</a></li>
+          </ul>
+        </nav>
+
+        <div class="nav-actions">
+          <a class="btn-pill" href="../download/" data-smart-download>Download</a>
+          <button
+            class="menu-toggle"
+            type="button"
+            aria-label="Open menu"
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+            data-menu-toggle
+          >
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round">
+              <path d="M4 7h16M4 12h16M4 17h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-nav" class="mobile-nav" hidden data-mobile-nav>
+        <ul>
+          <li><a href="../#habits">Features</a></li>
+          <li><a href="../help/">Help</a></li>
+          <li><a href="../terms/">Terms</a></li>
+          <li><a href="../privacy/">Privacy</a></li>
+          <li><a href="../delete-account/">Delete Account</a></li>
+          <li><a class="mobile-cta" href="../download/" data-smart-download>Download KeepUp</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <section class="page-hero">
+      <div class="container">
+        <h1 class="comic-title comic-title--sm">Accessibility</h1>
+        <p>Our commitment to keeping KeepUp usable for everyone.</p>
+        <span class="page-meta">Last Updated: <span data-effective-date>December 29, 2026</span></span>
+      </div>
+    </section>
+
+    <main id="main-content" class="doc-wrap">
+      <article class="doc-card">
+        <h2>Our Standard</h2>
+        <p>
+          KeepUp aims to conform to the Web Content Accessibility Guidelines (<strong>WCAG 2.1 Level AA</strong>). We want this website to work smoothly with keyboards, screen readers, browser zoom, and reduced-motion preferences.
+        </p>
+
+        <h2>What We Build In</h2>
+        <ul>
+          <li>Semantic HTML landmarks (header, nav, main, footer) and a skip-to-content link on main pages.</li>
+          <li>Full keyboard navigation with visible focus indicators on links, buttons, menus, and form controls.</li>
+          <li>Alternative text for meaningful images and empty alt text for decorative artwork.</li>
+          <li>Readable color contrast between text and background colors across KeepUp's Park palette.</li>
+          <li>Support for <code>prefers-reduced-motion</code>, disabling character bobbing, arrow pulsing, and scroll animations when turned on.</li>
+          <li>Labeled form inputs and live error/status announcements on the account deletion page.</li>
+        </ul>
+
+        <h2>Known Limitations</h2>
+        <p>
+          If you spot an accessibility issue on any page, including contrast, keyboard focus, screen reader labels, or form navigation, please tell us so we can fix it.
+        </p>
+
+        <h2>Report an Issue</h2>
+        <p>
+          Email <a href="mailto:support@keepup.app" data-support-email style="text-decoration: underline;">support@keepup.app</a> with the page URL and what went wrong. We review accessibility reports promptly and work to resolve them.
+        </p>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-bottom" style="padding-top: 0;">
+          <span>&copy; <span data-year>2026</span> KeepUp. All rights reserved.</span>
+          <span>
+            <a href="../">Home</a> &middot;
+            <a href="../help/">Help</a> &middot;
+            <a href="../terms/">Terms</a> &middot;
+            <a href="../privacy/">Privacy</a> &middot;
+            <a href="../delete-account/">Account Deletion</a>
+          </span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
