@@ -3,32 +3,43 @@
  * ----------------------------
  * Update store URLs, contact info, or Supabase settings in this single file.
  * All pages (landing page, /appstore, /playstore, /download, /terms, /privacy,
- * /help, and /delete-account) read from here automatically.
+ * /accessibility, /help, and /delete-account) read from here automatically.
+ *
+ * Developer identity: KeepUp is developed and operated by Isaac Fajardo Gregorio,
+ * an independent software developer using the IFG brand (not a corporation or LLC).
  */
 export const KEEPUP_CONFIG = {
   appName: 'KeepUp',
-  companyName: 'KeepUp',
+  developerName: 'Isaac Fajardo Gregorio',
+  developerBrand: 'IFG',
+  // Kept for backward compatibility; IFG is an independent developer brand, not a corporate entity.
+  companyName: 'Isaac Fajardo Gregorio (IFG)',
+  websiteUrl: 'https://www.thekeepupapp.com/',
   tagline: 'Turn daily habits into friendly challenges with your crew.',
 
-  // Store links (placeholders until App Store & Google Play listings are live)
+  // Store links (set live flags to true once App Store & Google Play listings are published)
   appleAppStoreUrl: 'https://apps.apple.com/app/keepup/id0000000000',
   appleAppStoreLive: false, // Set to true once the real App Store listing is published
 
   googlePlayStoreUrl: 'https://play.google.com/store/apps/details?id=com.ifg.keepup',
   googlePlayStoreLive: false, // Set to true once the real Google Play listing is published
 
-  // Contact & Support (placeholders until real inboxes are live)
+  // Official active contact email addresses:
+  // - support@thekeepupapp.com: General support, technical issues, billing, community safety, Terms of Service
+  // - privacy@thekeepupapp.com: Privacy Policy, privacy inquiries, personal data access & privacy rights
+  // - delete@thekeepupapp.com: Account deletion & data deletion assistance
   supportEmail: 'support@thekeepupapp.com',
+  privacyEmail: 'privacy@thekeepupapp.com',
   legalEmail: 'privacy@thekeepupapp.com',
   deletionEmail: 'delete@thekeepupapp.com',
 
-  // Legal effective date shown on /terms and /privacy
-  legalEffectiveDate: 'December 29, 2026',
+  // Legal revision / effective date shown on /terms, /privacy, and /accessibility
+  legalEffectiveDate: 'December 30, 2026',
 
   // Public Supabase client credentials (safe to expose in static web apps;
   // protected by Row Level Security and authenticated JWT verification).
-  // Remember to add your deployed `/delete-account/` URL to Supabase Auth ->
-  // URL Configuration -> Redirect URLs so Google OAuth returns here cleanly.
+  // Ensure https://www.thekeepupapp.com/delete-account/ (and non-www if needed)
+  // is listed in Supabase Auth -> URL Configuration -> Redirect URLs.
   supabaseUrl: 'https://vbqdlldxwjiuotgiicoi.supabase.co',
   supabasePublishableKey: 'sb_publishable_7VPKdbXGFDTPfxXGz9dm-Q_HJW1JM-n',
 };

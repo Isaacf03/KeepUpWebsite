@@ -34,6 +34,21 @@ function showBanner(type, message) {
   els.banner.hidden = false;
   els.banner.className = `status-banner status-banner--${type}`;
   els.banner.textContent = message;
+  if (type === 'error' && typeof els.banner.scrollIntoView === 'function') {
+    els.banner.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  }
+}
+
+function formatAuthError(err, fallback) {
+  const raw = (err?.message || '').trim();
+  if (!raw) return fallback;
+  if (/invalid login credentials/i.test(raw)) {
+    return 'Incorrect email or password. Please check your credentials and try again, or use Request Deletion by Email below.';
+  }
+  if (/failed to fetch|networkerror|load failed/i.test(raw)) {
+    return 'Could not reach KeepUp servers. Please check your internet connection and try again.';
+  }
+  return raw;
 }
 
 function setView(view) {
@@ -153,7 +168,8 @@ async function handleGoogleSignIn() {
     els.googleBtn.disabled = false;
     showBanner(
       'error',
-      err?.message || 'Could not start Google Sign-In. Please try again or email support.',
+      err?.message ||
+        `Could not start Google Sign-In. Please try again or email ${KEEPUP_CONFIG.deletionEmail}.`,
     );
   }
 }
@@ -182,7 +198,7 @@ async function handleEmailSignIn(event) {
     }
     await renderSignedInUser(data.user);
   } catch (err) {
-    showBanner('error', err?.message || 'Invalid email or password. Please try again.');
+    showBanner('error', formatAuthError(err, 'Invalid email or password. Please try again.'));
   } finally {
     busy = false;
     els.emailSubmitBtn.disabled = false;
@@ -228,7 +244,7 @@ async function handleDeleteAccount() {
       const payload = await readInvokeErrorPayload(error);
       if (payload?.code === 'apple_reauth_required') {
         throw new Error(
-          'This account uses Sign in with Apple and requires one final Apple confirmation on iOS. Please open the KeepUp app on your iPhone (Profile -> Settings -> Delete account) or email support for help.',
+          `This account uses Sign in with Apple and requires one final Apple confirmation on iOS. Please open the KeepUp app on your iPhone (Profile -> Settings -> Delete account) or email ${KEEPUP_CONFIG.deletionEmail} for deletion assistance.`,
         );
       }
       const message =
@@ -250,10 +266,16 @@ async function handleDeleteAccount() {
     activeUser = null;
     showBanner('', '');
     setView('deleted');
+    if (typeof els.deletedView?.scrollIntoView === 'function') {
+      els.deletedView.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
   } catch (err) {
     showBanner(
       'error',
-      err?.message || 'Could not delete your account right now. Please check your connection and try again.',
+      formatAuthError(
+        err,
+        'Could not delete your account right now. Please check your connection and try again.',
+      ),
     );
   } finally {
     busy = false;
@@ -266,7 +288,7 @@ async function initAccountDeletion() {
   if (!KEEPUP_CONFIG.supabaseUrl || !KEEPUP_CONFIG.supabasePublishableKey) {
     showBanner(
       'error',
-      'Web account deletion is not configured yet. Please delete your account inside the KeepUp app or contact support.',
+      `Web account deletion is not configured yet. Please delete your account inside the KeepUp app or email ${KEEPUP_CONFIG.deletionEmail}.`,
     );
     els.googleBtn.disabled = true;
     els.emailSubmitBtn.disabled = true;

@@ -10,8 +10,8 @@ function initSite() {
     }
   });
 
-  document.querySelectorAll('[data-legal-email]').forEach((el) => {
-    const email = KEEPUP_CONFIG.legalEmail;
+  document.querySelectorAll('[data-legal-email], [data-privacy-email]').forEach((el) => {
+    const email = KEEPUP_CONFIG.privacyEmail || KEEPUP_CONFIG.legalEmail;
     el.textContent = email;
     if (el.tagName === 'A') {
       el.setAttribute('href', `mailto:${email}`);

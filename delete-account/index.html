@@ -6,8 +6,9 @@
     <title>Delete Account | KeepUp</title>
     <meta
       name="description"
-      content="Sign in with Google or Email to permanently delete your KeepUp account."
+      content="Verify your account to permanently delete your KeepUp account and personal data. KeepUp is developed and operated by Isaac Fajardo Gregorio (IFG)."
     />
+    <link rel="canonical" href="https://www.thekeepupapp.com/delete-account/" />
     <link rel="icon" type="image/png" href="../assets/brand/favicon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -67,18 +68,25 @@
     <section class="page-hero">
       <div class="container">
         <h1 class="comic-title comic-title--sm">Delete Account</h1>
-        <p>Sign in with Google or Email to wipe your KeepUp account permanently.</p>
+        <p>Permanently delete your KeepUp account and personal data without reinstalling the app.</p>
+        <span class="page-meta">App: KeepUp &middot; Developer: Isaac Fajardo Gregorio (IFG)</span>
       </div>
     </section>
 
     <main id="main-content" class="doc-wrap">
       <section class="doc-card" aria-labelledby="deletion-card-heading">
+        <div class="callout callout--sage" style="margin-top: 0; margin-bottom: 20px;">
+          <p style="margin: 0;">
+            <strong>KeepUp</strong> is developed and operated by <strong>Isaac Fajardo Gregorio</strong>, an independent software developer using the <strong>IFG</strong> brand. For full data-handling details, see our <a href="../privacy/" style="text-decoration: underline;">Privacy Policy</a>; for deletion assistance, email <a href="mailto:delete@thekeepupapp.com?subject=KeepUp%20Account%20Deletion%20Request" data-deletion-email data-show-email style="text-decoration: underline;">delete@thekeepupapp.com</a>.
+          </p>
+        </div>
+
         <div id="status-banner" class="status-banner" role="alert" hidden style="margin-bottom: 18px;"></div>
 
         <div id="signed-out-view">
-          <h2 id="deletion-card-heading">Step 1: Verify your account</h2>
+          <h2 id="deletion-card-heading">Step 1: Verify your KeepUp account</h2>
           <p>
-            Log in with Google or Email to delete right away. Signed up with Apple? Use the email request button below, or delete directly inside the KeepUp app.
+            Sign in with <strong>Google</strong> or <strong>Email &amp; Password</strong> to verify ownership and delete your account immediately. If you registered with <strong>Sign in with Apple</strong> or can no longer sign in, delete in the app (<code>Profile &rarr; Settings &rarr; Delete account</code>) or submit a verified email deletion request below.
           </p>
 
           <div class="auth-stack">
@@ -128,8 +136,8 @@
 
             <div class="callout callout--sage" style="margin: 0;">
               <p style="margin: 0 0 12px;">
-                Opens your email app with a ready-to-send deletion request. Or email
-                <strong data-deletion-email>delete@thekeepupapp.com</strong> directly from the address tied to your account.
+                Send a ready-to-send deletion request from the email address linked to your KeepUp account (including an Apple Hide My Email relay address), or email
+                <strong data-deletion-email>delete@thekeepupapp.com</strong> directly with your <code>@username</code>. Verified email deletion requests supplement self-service deletion and are processed within <strong>7 days</strong>.
               </p>
               <div class="action-row">
                 <a
@@ -148,7 +156,7 @@
         </div>
 
         <div id="signed-in-view" hidden>
-          <h2>Step 2: Confirm deletion</h2>
+          <h2>Step 2: Confirm permanent deletion</h2>
 
           <div class="account-pill" style="margin: 16px 0 20px;">
             <div class="account-pill-meta">
@@ -161,14 +169,14 @@
           </div>
 
           <div class="callout callout--danger">
-            <strong>There is no undo.</strong> Deleting your account wipes your profile, login, outfits, Coins, XP, solo challenges, and personal messages right away.
+            <strong>This action is permanent and cannot be undone.</strong> Confirming below immediately deletes your KeepUp profile, login credentials, outfits, virtual Coins, XP, solo challenges, friendships, and personal messages.
           </div>
 
           <div class="form-grid" style="margin-top: 18px;">
             <label class="checkbox-row">
               <input id="confirm-checkbox" type="checkbox" />
               <span>
-                I understand my account and personal data will be deleted, and any shared challenges or group chats I created will transfer to another member.
+                I understand my KeepUp account and personal data will be permanently deleted immediately, and any active shared challenges or group chats I created will transfer ownership to another remaining participant.
               </span>
             </label>
 
@@ -203,37 +211,49 @@
             style="width: 110px; margin: 0 auto 14px;"
           />
           <div class="callout callout--success" style="text-align: left;">
-            <strong>Your KeepUp account is deleted.</strong> Your profile, login, solo challenges, wallet, and personal messages have been removed.
+            <strong>Your KeepUp account has been permanently deleted.</strong> Your login credentials, profile, private age-assurance record, solo challenges, wallet, outfits, friendships, and personal messages have been removed.
           </div>
-          <p>You can always make a fresh account later if you want to jump back in.</p>
+          <p>
+            You can always create a fresh account later if you want to jump back in. Need further deletion assistance? Email <a href="mailto:delete@thekeepupapp.com?subject=KeepUp%20Account%20Deletion%20Request" data-deletion-email data-show-email style="text-decoration: underline;">delete@thekeepupapp.com</a>.
+          </p>
           <div class="action-row" style="justify-content: center; margin-top: 16px;">
             <a class="btn-pill" href="../">Back to KeepUp Home</a>
+            <a class="btn-pill btn-pill--light" href="../privacy/">Privacy Policy</a>
           </div>
         </div>
       </section>
 
       <section class="doc-card" aria-labelledby="what-happens-heading">
-        <h2 id="what-happens-heading">What gets deleted</h2>
+        <h2 id="what-happens-heading">Deletion Process, Timeline &amp; Data Retention</h2>
 
-        <h3>Removed immediately</h3>
+        <h3>Processing Timeline</h3>
         <ul>
-          <li>Your Google, Apple, or Email login credentials and active sessions.</li>
-          <li>Profile fields: display name, <code>@username</code>, birthday, email.</li>
-          <li>Character outfits, Shop items, Coins, and XP.</li>
-          <li>Solo challenges, personal logs, friend links, push tokens, and personal messages.</li>
+          <li><strong>Self-Service Web &amp; In-App Deletion:</strong> Processed <strong>immediately</strong> upon confirmation (routine encrypted database backups automatically overwrite on their standard short retention cycle).</li>
+          <li><strong>Email Deletion Assistance:</strong> Verified manual requests sent to <a href="mailto:delete@thekeepupapp.com?subject=KeepUp%20Account%20Deletion%20Request" data-deletion-email data-show-email style="text-decoration: underline;">delete@thekeepupapp.com</a> supplement self-service deletion and are completed within <strong>7 days</strong> of verifying account ownership.</li>
         </ul>
 
-        <h3>Transferred to your friends</h3>
+        <h3>Permanently Deleted Data</h3>
         <ul>
-          <li>If you created a shared group chat or shared challenge, ownership moves to the earliest remaining member so their group keeps going.</li>
+          <li>Your Google, Apple, or Email login credentials and active sessions (including revocation of linked Sign in with Apple grants where applicable).</li>
+          <li>Profile and account records: <code>@username</code>, display name, email address, and private age-assurance / eligibility record.</li>
+          <li>Character outfits, owned Shop items, virtual Coins, and XP.</li>
+          <li>Solo challenges, synced personal step/sleep/screen-time/habit totals, friend connections, push notification tokens, and personal direct messages.</li>
+        </ul>
+
+        <h3>Shared Content &amp; Legitimately Retained Data</h3>
+        <ul>
+          <li><strong>Shared Challenges &amp; Group Chats:</strong> If you created a shared challenge or shared group chat that still has other active members, creator ownership automatically transfers to the earliest remaining member so other participants do not lose their shared progress. Empty shared challenges or group chats are deleted immediately.</li>
+          <li><strong>Legitimately Retained / Non-Personal Records:</strong> Anonymous, non-identifying aggregate diagnostics are not linked to your identity. Minimal fraud-prevention, safety, or legal-compliance records are retained only where and for as long as strictly required by applicable law.</li>
         </ul>
 
         <h3>Using Sign in with Apple?</h3>
         <p>
-          Apple accounts sometimes require one last confirmation on iOS. Open <strong>Profile &rarr; Settings &rarr; Delete account</strong> inside the KeepUp app on your iPhone.
+          Apple accounts require an iOS authorization confirmation to revoke the Sign in with Apple token live. You can either delete immediately on your iPhone in <strong>Profile &rarr; Settings &rarr; Delete account</strong> inside KeepUp, or use the <strong>Request Deletion by Email</strong> button above if you no longer have the app installed.
         </p>
+
+        <h3>Privacy Policy &amp; Deletion Assistance</h3>
         <p>
-          Need help? Email <a href="mailto:support@thekeepupapp.com" data-support-email style="text-decoration: underline;">support@thekeepupapp.com</a> from the address tied to your account.
+          Read our <a href="../privacy/" style="text-decoration: underline;">Privacy Policy</a> and <a href="../terms/" style="text-decoration: underline;">Terms of Service</a>, visit <a href="../help/" style="text-decoration: underline;">Help &amp; Support</a>, or email <a href="mailto:delete@thekeepupapp.com?subject=KeepUp%20Account%20Deletion%20Request" data-deletion-email data-show-email style="text-decoration: underline;">delete@thekeepupapp.com</a> for account and data deletion assistance.
         </p>
       </section>
     </main>
@@ -241,7 +261,7 @@
     <footer class="site-footer">
       <div class="container">
         <div class="footer-bottom" style="padding-top: 0;">
-          <span>&copy; <span data-year>2026</span> KeepUp. All rights reserved.</span>
+          <span>&copy; <span data-year>2026</span> Isaac Fajardo Gregorio (IFG). All rights reserved.</span>
           <span>
             <a href="../">Home</a> &middot;
             <a href="../help/">Help</a> &middot;
