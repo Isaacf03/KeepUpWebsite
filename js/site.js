@@ -115,6 +115,67 @@ function initSite() {
   } else {
     revealEls.forEach((el) => el.classList.add('is-visible'));
   }
+
+  // Mobile challenges carousel controls (arrows + dots)
+  const track = document.querySelector('.habit-grid');
+  const prevBtn = document.querySelector('[data-carousel-prev]');
+  const nextBtn = document.querySelector('[data-carousel-next]');
+  const dots = Array.from(document.querySelectorAll('[data-carousel-dots] .carousel-dot'));
+  if (track && prevBtn && nextBtn && dots.length > 0) {
+    const cards = Array.from(track.querySelectorAll('.habit-card'));
+    const getActiveIndex = () => {
+      const center = track.scrollLeft + track.clientWidth / 2;
+      let closest = 0;
+      let bestDist = Infinity;
+      cards.forEach((card, i) => {
+        const cardCenter = card.offsetLeft + card.offsetWidth / 2;
+        const dist = Math.abs(center - cardCenter);
+        if (dist < bestDist) {
+          bestDist = dist;
+          closest = i;
+        }
+      });
+      return closest;
+    };
+
+    const syncUI = (index) => {
+      dots.forEach((dot, i) => {
+        const active = i === index;
+        dot.classList.toggle('is-active', active);
+        dot.setAttribute('aria-selected', String(active));
+      });
+      prevBtn.disabled = index <= 0;
+      nextBtn.disabled = index >= cards.length - 1;
+    };
+
+    const goTo = (index) => {
+      const clamped = Math.max(0, Math.min(cards.length - 1, index));
+      const card = cards[clamped];
+      if (!card) return;
+      const targetLeft = card.offsetLeft - (track.clientWidth - card.offsetWidth) / 2;
+      track.scrollTo({ left: Math.max(0, targetLeft), behavior: 'smooth' });
+      syncUI(clamped);
+    };
+
+    prevBtn.addEventListener('click', () => goTo(getActiveIndex() - 1));
+    nextBtn.addEventListener('click', () => goTo(getActiveIndex() + 1));
+    dots.forEach((dot, i) => dot.addEventListener('click', () => goTo(i)));
+
+    let rafId = null;
+    track.addEventListener(
+      'scroll',
+      () => {
+        if (rafId !== null) return;
+        rafId = window.requestAnimationFrame(() => {
+          syncUI(getActiveIndex());
+          rafId = null;
+        });
+      },
+      { passive: true },
+    );
+
+    syncUI(0);
+  }
 }
 
 if (document.readyState === 'loading') {

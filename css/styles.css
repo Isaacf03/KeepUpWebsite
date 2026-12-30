@@ -739,6 +739,11 @@ a {
   line-height: 1.45;
 }
 
+/* Mobile carousel controls (hidden on desktop/tablet) */
+.carousel-controls {
+  display: none;
+}
+
 /* Feature Split Showcase */
 .feature-split {
   display: grid;
@@ -1417,6 +1422,61 @@ a {
     flex: 0 0 76%;
     max-width: 280px;
     scroll-snap-align: center;
+  }
+  .carousel-controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    margin-top: 8px;
+  }
+  .carousel-arrow {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    padding: 8px;
+    border-radius: 50%;
+    border: 2.5px solid var(--border-strong);
+    background: var(--page-bg);
+    box-shadow: 0 3px 0 var(--border-strong);
+    cursor: pointer;
+    transition: transform 0.14s ease, opacity 0.14s ease;
+  }
+  .carousel-arrow:active:not(:disabled) {
+    transform: translateY(2px);
+    box-shadow: 0 1px 0 var(--border-strong);
+  }
+  .carousel-arrow:disabled {
+    opacity: 0.35;
+    cursor: default;
+  }
+  .carousel-arrow img {
+    width: 22px;
+    height: auto;
+  }
+  .carousel-arrow--next img {
+    transform: scaleX(-1);
+  }
+  .carousel-dots {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .carousel-dot {
+    width: 11px;
+    height: 11px;
+    padding: 0;
+    border-radius: 50%;
+    border: 2px solid var(--ink);
+    background: var(--page-bg);
+    cursor: pointer;
+    transition: transform 0.16s ease, background 0.16s ease;
+  }
+  .carousel-dot.is-active {
+    background: var(--accent);
+    transform: scale(1.22);
   }
   .store-dock {
     width: 100%;
