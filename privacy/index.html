@@ -6,7 +6,7 @@
     <title>Privacy Policy | KeepUp</title>
     <meta
       name="description"
-      content="What data KeepUp collects, why we need it, and how to delete your account."
+      content="KeepUp Privacy Policy covering account data, age assurance, Apple Health, Health Connect, Screen Time, RevenueCat, PostHog, and permanent account deletion."
     />
     <link rel="icon" type="image/png" href="../assets/brand/favicon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -66,84 +66,154 @@
     <section class="page-hero">
       <div class="container">
         <h1 class="comic-title comic-title--sm">Privacy Policy</h1>
-        <p>What KeepUp reads, where it lives, and how to wipe it.</p>
+        <p>What KeepUp reads, where it lives, and how to delete it permanently.</p>
         <span class="page-meta">Effective Date: <span data-effective-date>December 29, 2026</span></span>
       </div>
     </section>
 
     <main id="main-content" class="doc-wrap">
       <article class="doc-card">
+        <p>
+          <strong>Operator:</strong> KeepUp ("KeepUp," "we," "us," or "our")<br />
+          <strong>Contact Email:</strong>
+          <a href="mailto:privacy@thekeepupapp.com" data-legal-email style="text-decoration: underline;">privacy@thekeepupapp.com</a>
+        </p>
+
+        <h2>1. Overview &amp; Data Minimization</h2>
+        <p>
+          KeepUp is a personal habit, wellness, and friendly accountability application. We design KeepUp around strict data minimization: we collect only the information required to operate the features you choose to use.
+        </p>
         <div class="callout callout--sage">
-          <strong>Short version:</strong> We do not sell your data. We do not run third-party ads. Your contacts stay on your phone, Screen Time app names stay on your phone, and you can delete your account anytime in the app or <a href="../delete-account/" style="text-decoration: underline;">on this page</a>.
+          <ul style="margin: 0;">
+            <li><strong>We never sell your personal information.</strong></li>
+            <li><strong>We never share health, sleep, or screen-time data with advertisers or data brokers.</strong></li>
+            <li><strong>We never track you across other companies' apps or websites for targeted advertising.</strong></li>
+          </ul>
         </div>
 
-        <h2>1. Data You Give Us</h2>
-        <ul>
-          <li><strong>Account info:</strong> Name, <code>@username</code>, email address, birthday (used to confirm minimum age), and sign-in provider (Email, Google, or Apple).</li>
-          <li><strong>App activity:</strong> Challenges you join or create, manual logs (water cups, reading pages), friend links, blocked accounts, outfits, Coins, XP, and chat messages.</li>
-          <li><strong>Notifications:</strong> Your device push token if you turn on message or challenge alerts.</li>
-        </ul>
-
-        <h2>2. Health Data (Apple Health &amp; Health Connect)</h2>
-        <p>
-          KeepUp asks for health access only when you join or create a <strong>Steps</strong> or <strong>Sleep Time</strong> challenge.
-        </p>
-        <ul>
-          <li><strong>Read-only:</strong> We never write or change records in Apple Health or Health Connect.</li>
-          <li><strong>Minimal scope:</strong> We read step count and sleep duration for your active challenge window. We never ask for heart rate, GPS location, or medical records.</li>
-          <li><strong>Challenge members only:</strong> Only the totals for your active challenge are uploaded and shown to people in that challenge.</li>
-          <li><strong>Limited use:</strong> Health data is used only to run your KeepUp challenges. We never sell it, hand it to brokers, or use it for ads.</li>
-        </ul>
-
-        <h2>3. Screen Time &amp; Usage Access</h2>
-        <p>
-          For <strong>Screen Time</strong> challenges, KeepUp uses Apple Screen Time (Family Controls) on iOS or Usage Access on Android to read today's total phone usage hours.
-        </p>
-        <ul>
-          <li>Only your <strong>daily total hours</strong> are synced and shown to challenge members.</li>
-          <li><strong>Individual app names and websites are never uploaded.</strong></li>
-        </ul>
-
-        <h2>4. Contacts</h2>
-        <p>
-          If you turn on friend suggestions in Friends, KeepUp checks contact names on your device only. Your address book is never uploaded to our servers.
-        </p>
-
-        <h2>5. Infrastructure Providers</h2>
-        <ul>
-          <li><strong>Supabase:</strong> Authentication, database with Row Level Security, file storage, and Edge Functions.</li>
-          <li><strong>Google &amp; Apple Sign-In:</strong> Used only when you choose to log in with them.</li>
-          <li><strong>Push delivery (APNs, Firebase/Android, Expo):</strong> Delivers notifications you opt into.</li>
-        </ul>
-
-        <h2>6. Revoking Permissions</h2>
-        <p>
-          Pause tracking inside a challenge anytime, or turn off permissions in Apple Health, Health Connect, Screen Time, Usage Access, Contacts, or your phone Settings. Future reads stop right away; already-recorded challenge totals stay put.
-        </p>
-
-        <h2>7. Deleting Your Account</h2>
-        <p>Delete your account permanently in either place:</p>
+        <h2>2. Information We Collect</h2>
         <ol>
-          <li><strong>In the app:</strong> Open <strong>Profile &rarr; Settings &rarr; Delete account</strong>.</li>
-          <li><strong>On the web:</strong> Visit <a href="../delete-account/" style="text-decoration: underline;">Account Deletion</a>, sign in with Google or Email, and confirm.</li>
+          <li>
+            <strong>Account &amp; Profile Data</strong>
+            <ul>
+              <li>Your sign-in credential: email address (for email/password accounts), Sign in with Apple identifier, or Google Sign-In identifier.</li>
+              <li>Your required unique <code>@username</code>, optional display name, and character/wardrobe customization state.</li>
+              <li>KeepUp does not require your phone number or last name to create an account.</li>
+            </ul>
+          </li>
+          <li>
+            <strong>Age Eligibility &amp; OS Age-Assurance Signals</strong>
+            <ul>
+              <li>To verify regional minimum-age eligibility while minimizing personal data collection, KeepUp checks privacy-preserving operating-system age signals (<strong>Apple Declared Age Range</strong> on supported iOS devices and <strong>Google Play Age Signals</strong> on supported Android devices) or a neutral birthday check.</li>
+              <li>Age-assurance signals and age brackets are used strictly for minimum-age gating and minor-safety protections (such as honoring OS communication limits and defaulting friend-suggestion discovery off for minors). They are stored in an owner-only protected database record, never displayed publicly, and never used for marketing, advertising, or profiling.</li>
+            </ul>
+          </li>
+          <li>
+            <strong>Optional Apple Health &amp; Health Connect Totals (Steps &amp; Sleep)</strong>
+            <ul>
+              <li>KeepUp requests read-only access to <strong>Apple Health</strong> (iOS) or <strong>Health Connect</strong> (Android) only when you create, join, or connect a <strong>Steps</strong> or <strong>Sleep Time</strong> challenge.</li>
+              <li>Only the total step count or total sleep duration recorded during your active challenge window is synced to KeepUp's backend and shared with members of that challenge.</li>
+              <li>KeepUp never writes or modifies health records and never requests heart rate, location, or unrelated medical/health measurements. Use of Apple HealthKit and Google Health Connect data complies strictly with platform health privacy and Limited Use policies.</li>
+            </ul>
+          </li>
+          <li>
+            <strong>Optional Screen Time Daily Totals</strong>
+            <ul>
+              <li>KeepUp requests <strong>Apple Screen Time</strong> (<code>FamilyControls</code> / <code>DeviceActivity</code> on iOS) or <strong>Usage Access</strong> (<code>PACKAGE_USAGE_STATS</code> on Android) only when you join or connect a <strong>Screen Time</strong> challenge.</li>
+              <li>Only your aggregate daily screen-time duration is synced to update challenge progress with members of that challenge. Individual app names, websites visited, notifications, and per-app activity histories remain on your device and are <strong>never uploaded</strong>.</li>
+            </ul>
+          </li>
+          <li>
+            <strong>Optional On-Device-Only Contact Matching</strong>
+            <ul>
+              <li>If you opt into contact-based friend suggestions in the Friends tab, KeepUp checks contact names strictly in memory on your device against candidate suggestions.</li>
+              <li>Your address book, phone numbers, and contact email addresses are <strong>never uploaded to or stored on KeepUp servers</strong>.</li>
+            </ul>
+          </li>
+          <li>
+            <strong>Challenges, Friends, Chat &amp; Safety Data</strong>
+            <ul>
+              <li>Friend requests, friendships, solo and shared challenge participation and progress, direct messages, group chats, message read/typing states, and safety blocks or abuse reports you submit.</li>
+            </ul>
+          </li>
+          <li>
+            <strong>Push Notification Tokens</strong>
+            <ul>
+              <li>If you enable push notifications, KeepUp stores your device push token solely to deliver challenge, friend, and chat notifications you enable. Tokens are deactivated when you sign out and deleted when you delete your account.</li>
+            </ul>
+          </li>
         </ol>
+
+        <h2>3. In-App Purchases (RevenueCat) &amp; Anonymous Usage Analytics (PostHog)</h2>
+        <ol>
+          <li>
+            <strong>In-App Purchases &amp; Spending Tracking (RevenueCat)</strong>
+            <ul>
+              <li>Optional paid digital items (such as Pro Pass seasonal tickets and Coin Packs) are billed directly through <strong>Apple App Store</strong> or <strong>Google Play</strong>. KeepUp never receives or stores your payment card, bank, Apple Pay, or Google Pay credentials.</li>
+              <li>KeepUp uses <strong>RevenueCat</strong> to validate app-store purchase receipts, manage digital entitlements, and track in-app purchase transactions and spending status.</li>
+            </ul>
+          </li>
+          <li>
+            <strong>Anonymous App Usage Analytics (PostHog)</strong>
+            <ul>
+              <li>KeepUp uses <strong>PostHog</strong> to measure aggregate app usage, feature performance, and stability (such as screen views, button interactions, and error diagnostics).</li>
+              <li>PostHog analytics are configured <strong>anonymously and are NOT tied to your personal identity</strong>: usage events are never linked to your email address, real name, <code>@username</code>, health totals, screen-time totals, or chat messages, and are never used for cross-app tracking or third-party advertising.</li>
+            </ul>
+          </li>
+        </ol>
+
+        <h2>4. How Data Is Stored, Protected &amp; Shared</h2>
         <p>
-          Your login credentials (including Sign in with Apple revocation where applicable), profile, <code>@username</code>, outfits, Coins, XP, solo challenges, push tokens, and personal messages are deleted immediately. Shared group chats and shared challenges you created transfer to the earliest remaining participant so your friends keep their group.
+          Account, challenge, and chat records are hosted on <strong>Supabase</strong> with HTTPS/TLS encryption in transit, PostgreSQL Row-Level Security (RLS), and encrypted native token storage (<code>Expo SecureStore</code> on iOS and Android).
+        </p>
+        <p>We share data only with service providers acting on our instructions to operate KeepUp:</p>
+        <ul>
+          <li><strong>Supabase</strong> (authentication, database, edge functions, and asset storage)</li>
+          <li><strong>Apple &amp; Google</strong> (federated sign-in, OS push notification transport, and app-store billing)</li>
+          <li><strong>Expo Push Service</strong> (push notification routing)</li>
+          <li><strong>RevenueCat</strong> (in-app purchase receipt verification, entitlement management, and spending tracking)</li>
+          <li><strong>PostHog</strong> (anonymous, non-identified app usage analytics)</li>
+        </ul>
+        <p>
+          We may also disclose information when required by applicable law, valid legal process, or to protect the immediate safety of users (including child-safety obligations).
         </p>
 
-        <h2>8. Children</h2>
+        <h2>5. Regional Minimum Age &amp; Children's Privacy</h2>
         <p>
-          KeepUp is not for kids under 13 (or the minimum digital consent age where you live). If you think someone under that age signed up, email us and we will remove the account.
+          KeepUp is intended only for individuals aged <strong>13 and older</strong> globally, or <strong>14 to 16 and older</strong> in EEA/GDPR member states and other jurisdictions where local digital-consent laws mandate a higher minimum age.
+        </p>
+        <p>
+          We do not knowingly collect personal information from children under 13 (or under the applicable regional minimum age). Users below the minimum age are blocked from creating an account. If you believe an underage child has provided personal data to KeepUp, contact us at
+          <a href="mailto:support@thekeepupapp.com" data-support-email style="text-decoration: underline;">support@thekeepupapp.com</a>
+          and we will promptly delete the account and associated personal information.
         </p>
 
-        <h2>9. Security &amp; Rights</h2>
+        <h2>6. Data Retention &amp; Permanent Account Deletion</h2>
         <p>
-          Traffic uses HTTPS/TLS and database access is gated by per-user Row Level Security. Depending on where you live, you may have rights to access, correct, export, or delete your personal data.
+          We retain account data while your KeepUp account remains active. You may revoke Health, Screen Time, Contacts, or Notification permissions at any time in your phone's system Settings.
         </p>
+        <p>You can permanently delete your KeepUp account and personal data at any time:</p>
+        <ol>
+          <li><strong>In the App:</strong> Open <code>Profile &rarr; Settings &rarr; Delete account</code> (also available directly on intermediate onboarding and email-verification screens).</li>
+          <li><strong>On the Web:</strong> Visit <a href="../delete-account/" style="text-decoration: underline;">https://thekeepupapp.com/delete-account/</a> to sign in and confirm permanent deletion.</li>
+          <li><strong>By Email:</strong> If you can no longer sign in (for example, you no longer have access to an Apple device used for Sign in with Apple), email <a href="mailto:delete@thekeepupapp.com" data-deletion-email data-show-email style="text-decoration: underline;">delete@thekeepupapp.com</a> from your verified account email address with your <code>@username</code> and subject <em>"KeepUp Account Deletion Request"</em>. Verified manual requests are processed within 7 days.</li>
+        </ol>
+        <p><strong>What happens upon deletion:</strong></p>
+        <ul>
+          <li>Linked Sign in with Apple grants are revoked immediately where applicable.</li>
+          <li>Your login credentials, <code>@username</code>, profile, private age-assurance record, solo challenges, wallet/XP/coins, owned items, direct messages, friend connections, and push tokens are permanently deleted.</li>
+          <li>Any shared group chats or shared challenges you created that still have active participants automatically transfer ownership to the earliest remaining participant so friends' shared progress remains intact (empty shared groups or challenges are deleted immediately).</li>
+        </ul>
 
-        <h2>10. Contact</h2>
+        <h2>7. Your Privacy Rights &amp; Contact Us</h2>
         <p>
-          Email <a href="mailto:privacy@thekeepupapp.com" data-legal-email style="text-decoration: underline;">privacy@thekeepupapp.com</a> or <a href="mailto:support@thekeepupapp.com" data-support-email style="text-decoration: underline;">support@thekeepupapp.com</a>.
+          Depending on your jurisdiction (including the EEA, UK, and US states such as California), you have rights to access, correct, port/export, or delete your personal data, withdraw consent, or object to certain processing, free from unlawful discrimination.
+        </p>
+        <p>
+          To exercise any privacy right or ask questions about this Privacy Policy, contact us at
+          <a href="mailto:privacy@thekeepupapp.com" data-legal-email style="text-decoration: underline;">privacy@thekeepupapp.com</a>
+          or
+          <a href="mailto:support@thekeepupapp.com" data-support-email style="text-decoration: underline;">support@thekeepupapp.com</a>.
         </p>
       </article>
     </main>
