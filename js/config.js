@@ -13,11 +13,17 @@ export const KEEPUP_CONFIG = {
   tagline: 'Turn daily habits into friendly challenges with your crew.',
 
   // Store links (set live flags to true once App Store & Google Play listings are published)
-  appleAppStoreUrl: 'https://apps.apple.com/app/keepup/id0000000000',
+  appleAppStoreId: '6824146685',
+  appleAppStoreUrl: 'https://apps.apple.com/app/keepup/id6824146685',
   appleAppStoreLive: false, // Set to true once the real App Store listing is published
 
+  googlePlayStorePackage: 'com.ifg.keepup',
   googlePlayStoreUrl: 'https://play.google.com/store/apps/details?id=com.ifg.keepup',
   googlePlayStoreLive: false, // Set to true once the real Google Play listing is published
+
+  // Canonical Universal Link / Android App Link host for challenge invitations
+  canonicalInviteOrigin: 'https://www.thekeepupapp.com',
+  supportedInviteHosts: ['www.thekeepupapp.com', 'thekeepupapp.com'],
 
   // Official active contact email addresses:
   // - support@thekeepupapp.com: General support, technical issues, billing, community safety, Terms of Service

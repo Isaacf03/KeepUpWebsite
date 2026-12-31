@@ -1,0 +1,23 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["BTUC7XQW4A.com.ifg.keepup"],
+        "components": [
+          {
+            "/": "/challenge/join",
+            "comment": "Exact challenge invitation route"
+          },
+          {
+            "/": "/challenge/join/",
+            "comment": "Trailing-slash challenge invitation route"
+          },
+          {
+            "/": "/challenge/join/*",
+            "comment": "Path-token challenge invitation variants"
+          }
+        ]
+      }
+    ]
+  }
+}

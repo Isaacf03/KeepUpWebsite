@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Challenge Invitation | KeepUp</title>
+    <meta
+      name="description"
+      content="Open your KeepUp challenge invitation or install KeepUp on iOS and Android."
+    />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="referrer" content="no-referrer" />
+    <!-- When KEEPUP_CONFIG.appleAppStoreLive flips to true, uncomment static Smart App Banner for iOS Safari:
+    <meta name="apple-itunes-app" content="app-id=6824146685" />
+    -->
+    <link rel="canonical" href="https://www.thekeepupapp.com/challenge/join" />
+    <link rel="icon" type="image/png" href="../../assets/brand/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Itim&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../../css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header site-header--page">
+      <div class="nav-inner">
+        <a class="brand-link" href="../../" aria-label="KeepUp home">
+          <img class="brand-logo" src="../../assets/brand/keep-up-logo.png" alt="KeepUp" />
+        </a>
+        <div class="nav-actions">
+          <a class="btn-pill btn-pill--light" href="../../">Back to Home</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="redirect-shell">
+      <div class="redirect-card invite-card">
+        <span id="invite-eyebrow" class="eyebrow">Challenge Invite</span>
+        <img
+          id="invite-mascot"
+          class="redirect-mascot"
+          src="../../assets/characters/star.png"
+          alt="Star character"
+        />
+        <h1 id="invite-heading">You’re invited to a KeepUp challenge!</h1>
+        <p id="invite-copy">
+          Install KeepUp to preview this challenge and join your friends, or open it directly if
+          KeepUp is already on your phone.
+        </p>
+
+        <div id="invite-open-wrap" class="invite-open-wrap" hidden>
+          <a id="btn-open-app" class="btn-pill btn-pill--gold" href="../../download/">
+            Open in KeepUp
+          </a>
+          <p class="invite-open-hint">Already installed KeepUp? Tap above to open your invite.</p>
+        </div>
+
+        <div class="store-dock" role="group" aria-label="Download KeepUp" style="margin-top: 4px;">
+          <a id="btn-ios" class="store-btn" href="../../appstore/" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.78-.96 2.84 1.04.08 2.08-.52 2.72-1.3Z"
+              />
+            </svg>
+            App Store
+          </a>
+          <a id="btn-android" class="store-btn" href="../../playstore/" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                fill="#4285F4"
+                d="M3.6 2.4c-.3.3-.5.8-.5 1.4v16.4c0 .6.2 1.1.5 1.4l.1.1 9.2-9.2v-.2L3.7 2.3l-.1.1Z"
+              />
+              <path
+                fill="#34A853"
+                d="M16 15.6 12.9 12.5v-.2L16 9.2l.1.1 3.7 2.1c1 .6 1 1.6 0 2.2l-3.7 2.1-.1-.1Z"
+              />
+              <path
+                fill="#FBBC05"
+                d="M16.1 15.5 12.9 12.4 3.6 21.6c.4.4 1 .4 1.8 0l10.7-6.1Z"
+              />
+              <path
+                fill="#EA4335"
+                d="M16.1 9.3 5.4 3.2c-.8-.4-1.4-.4-1.8 0l9.3 9.2 3.2-3.1Z"
+              />
+            </svg>
+            Google Play
+          </a>
+        </div>
+
+        <p id="invite-store-note" class="invite-store-note" hidden></p>
+
+        <div id="invite-reopen-box" class="callout callout--sage invite-reopen-box" hidden>
+          <p class="invite-reopen-title">Joining after you install KeepUp</p>
+          <ol class="invite-steps">
+            <li>Install <strong>KeepUp</strong> above and sign in or create your account.</li>
+            <li>
+              Come back to your friend’s message (or this page) and
+              <strong>tap the invitation link again</strong> to preview and join the challenge.
+            </li>
+          </ol>
+          <div class="invite-link-pill">
+            <span class="invite-link-label">Your saved invitation link</span>
+            <code id="invite-canonical-url" class="invite-link-url"></code>
+            <div class="invite-link-actions">
+              <button
+                id="btn-copy-invite"
+                type="button"
+                class="btn-pill btn-pill--light invite-copy-btn"
+              >
+                Copy invite link
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div id="invite-invalid-actions" class="action-row" style="justify-content: center;" hidden>
+          <a class="btn-pill btn-pill--light" href="../../">Back to Home</a>
+        </div>
+
+        <p style="font-size: 0.96rem; margin-top: 4px;">
+          <a href="../../help/" style="text-decoration: underline;">Help</a> &middot;
+          <a href="../../terms/" style="text-decoration: underline;">Terms</a> &middot;
+          <a href="../../privacy/" style="text-decoration: underline;">Privacy</a> &middot;
+          <a href="../../delete-account/" style="text-decoration: underline;">Delete Account</a>
+        </p>
+      </div>
+    </main>
+
+    <script type="module">
+      import { KEEPUP_CONFIG, detectPlatform } from '../../js/config.js';
+      import {
+        buildCanonicalInvitationUrl,
+        buildCustomSchemeInvitationUrl,
+        buildRelativeFallbackUrl,
+        parseInvitationLocation,
+      } from '../../js/challenge-invite.js';
+
+      const platform = detectPlatform();
+      const parsed = parseInvitationLocation(window.location);
+
+      const eyebrow = document.getElementById('invite-eyebrow');
+      const mascot = document.getElementById('invite-mascot');
+      const heading = document.getElementById('invite-heading');
+      const copy = document.getElementById('invite-copy');
+      const openWrap = document.getElementById('invite-open-wrap');
+      const openBtn = document.getElementById('btn-open-app');
+      const iosBtn = document.getElementById('btn-ios');
+      const androidBtn = document.getElementById('btn-android');
+      const storeNote = document.getElementById('invite-store-note');
+      const reopenBox = document.getElementById('invite-reopen-box');
+      const canonicalUrlEl = document.getElementById('invite-canonical-url');
+      const copyBtn = document.getElementById('btn-copy-invite');
+      const invalidActions = document.getElementById('invite-invalid-actions');
+
+      // Wire store links directly once public store listings go live; otherwise preserve
+      // the existing /appstore/ and /playstore/ status pages.
+      if (KEEPUP_CONFIG.appleAppStoreLive && KEEPUP_CONFIG.appleAppStoreUrl) {
+        iosBtn.href = KEEPUP_CONFIG.appleAppStoreUrl;
+      }
+      if (KEEPUP_CONFIG.googlePlayStoreLive && KEEPUP_CONFIG.googlePlayStoreUrl) {
+        androidBtn.href = KEEPUP_CONFIG.googlePlayStoreUrl;
+      }
+
+      if (
+        (platform === 'ios' && !KEEPUP_CONFIG.appleAppStoreLive) ||
+        (platform === 'android' && !KEEPUP_CONFIG.googlePlayStoreLive)
+      ) {
+        storeNote.textContent =
+          'KeepUp is preparing for public store launch. Keep your invitation link handy so you can open it as soon as KeepUp is installed on your phone.';
+        storeNote.hidden = false;
+      }
+
+      if (parsed.token) {
+        const canonicalUrl = buildCanonicalInvitationUrl(parsed.token);
+        const schemeUrl = buildCustomSchemeInvitationUrl(parsed.token);
+
+        // Normalize path-token URLs (/challenge/join/<uuid>) to ?token=<uuid> in the address bar
+        // so bookmarking or refreshing always preserves the invitation token.
+        if (parsed.hasPathSegment && window.history && typeof window.history.replaceState === 'function') {
+          window.history.replaceState(null, '', buildRelativeFallbackUrl(parsed.token));
+        }
+
+        // Note: iOS Safari evaluates Smart App Banners from static <head> markup (see commented
+        // meta tag in <head> to uncomment when appleAppStoreLive flips to true). We still update/attach
+        // app-argument dynamically when live for browsers/webviews that inspect head metadata.
+        if (KEEPUP_CONFIG.appleAppStoreLive && KEEPUP_CONFIG.appleAppStoreId) {
+          const existingBanner = document.querySelector('meta[name="apple-itunes-app"]');
+          const smartBanner = existingBanner || document.createElement('meta');
+          smartBanner.name = 'apple-itunes-app';
+          smartBanner.content = `app-id=${KEEPUP_CONFIG.appleAppStoreId}, app-argument=${canonicalUrl}`;
+          if (!existingBanner) {
+            document.head.appendChild(smartBanner);
+          }
+        }
+
+        openBtn.href = schemeUrl;
+        openWrap.hidden = false;
+        canonicalUrlEl.textContent = canonicalUrl;
+        reopenBox.hidden = false;
+
+        // Explicit user-initiated copy action only (never reads the user's clipboard).
+        copyBtn.addEventListener('click', async () => {
+          const originalLabel = copyBtn.textContent;
+          try {
+            await navigator.clipboard.writeText(canonicalUrl);
+            copyBtn.textContent = 'Invite link copied!';
+          } catch {
+            copyBtn.textContent = 'Select the link above to copy';
+          }
+          window.setTimeout(() => {
+            copyBtn.textContent = originalLabel;
+          }, 2200);
+        });
+      } else {
+        eyebrow.textContent = 'Check Your Link';
+        mascot.src = '../../assets/characters/cloud.png';
+        mascot.alt = 'Cloud character';
+        heading.textContent = 'Invalid invitation link';
+        copy.textContent =
+          'This challenge link is missing a valid invitation token or was cut off. Ask your friend to share a fresh join link from KeepUp.';
+        invalidActions.hidden = false;
+      }
+    </script>
+  </body>
+</html>

@@ -1,6 +1,8 @@
 .git
 .gitignore
+.DS_Store
 README.md
 OVERVIEW.md
 wrangler.json
 .assetsignore
+tests

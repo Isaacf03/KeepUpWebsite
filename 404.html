@@ -3,6 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
     <title>Page Not Found | KeepUp</title>
     <link rel="icon" type="image/png" href="/assets/brand/favicon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -28,5 +29,15 @@
         </p>
       </div>
     </main>
+    <script type="module">
+      import { buildRelativeFallbackUrl, parseInvitationLocation } from '/js/challenge-invite.js';
+
+      // Preserve path-token challenge invitations (/challenge/join/<uuid>) on static hosting
+      // by forwarding them to /challenge/join/?token=<uuid>.
+      const parsed = parseInvitationLocation(window.location);
+      if (parsed.isInviteRoute) {
+        window.location.replace(buildRelativeFallbackUrl(parsed.token ?? parsed.rawToken));
+      }
+    </script>
   </body>
 </html>
